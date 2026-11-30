@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T19:24:50.582Z",
-  "count": 993,
+  "updated": "2026-11-30T19:51:08.985Z",
+  "count": 995,
   "cameras": [
     {
       "id": 4020,
@@ -3180,6 +3180,16 @@
       "videoUrl": "https://cfese05.services.ncdot.gov:8887/chan-5451_l/index.m3u8"
     },
     {
+      "id": 5338,
+      "roadway": "US-17 BUS",
+      "direction": "Eastbound",
+      "lat": 36.29544,
+      "lon": -76.2341,
+      "location": "CCTV01-US17Bus_GRIFFIN",
+      "county": null,
+      "videoUrl": "https://cfese02.services.ncdot.gov:8887/chan-6141_l/index.m3u8"
+    },
+    {
       "id": 5345,
       "roadway": "NC-12",
       "direction": "Northbound",
@@ -3828,16 +3838,6 @@
       "location": "CCTV04-I95-141M_NC43",
       "county": null,
       "videoUrl": "https://cfese02.services.ncdot.gov:8887/chan-5505_l/index.m3u8"
-    },
-    {
-      "id": 5429,
-      "roadway": "I-95",
-      "direction": "Northbound",
-      "lat": 36.06359,
-      "lon": -77.82237,
-      "location": "CCTV04-I95-145N_NC48",
-      "county": null,
-      "videoUrl": "https://cfese06.services.ncdot.gov:8887/chan-5506_l/index.m3u8"
     },
     {
       "id": 5430,
@@ -5252,6 +5252,16 @@
       "location": "CCTV05-I40-285E_AVIATION",
       "county": null,
       "videoUrl": "https://cfsse02.services.ncdot.gov:8887/chan-5668_l/index.m3u8"
+    },
+    {
+      "id": 5591,
+      "roadway": "I-40",
+      "direction": "Eastbound",
+      "lat": 35.84011,
+      "lon": -78.78192,
+      "location": "CCTV05-I40-286E_OLDREEDYCREEK",
+      "county": null,
+      "videoUrl": "https://cfsse03.services.ncdot.gov:8887/chan-5669_l/index.m3u8"
     },
     {
       "id": 5592,
@@ -7854,6 +7864,26 @@
       "videoUrl": "https://cftse01.services.ncdot.gov:8887/chan-6058_l/index.m3u8"
     },
     {
+      "id": 5931,
+      "roadway": "I-85",
+      "direction": "Northbound",
+      "lat": 35.67761,
+      "lon": -80.41287,
+      "location": "CCTV09-I85-79N_OLDUNIONCHURCH",
+      "county": null,
+      "videoUrl": "https://cftse03.services.ncdot.gov:8887/chan-6059_l/index.m3u8"
+    },
+    {
+      "id": 5932,
+      "roadway": "I-85",
+      "direction": "Northbound",
+      "lat": 35.6952,
+      "lon": -80.40082,
+      "location": "CCTV09-I85-81N_LONGFERRY",
+      "county": null,
+      "videoUrl": "https://cftse09.services.ncdot.gov:8887/chan-6060_l/index.m3u8"
+    },
+    {
       "id": 5933,
       "roadway": "I-85",
       "direction": "Southbound",
@@ -8022,16 +8052,6 @@
       "location": "CCTV09-US421-227.5N",
       "county": null,
       "videoUrl": "https://cftse01.services.ncdot.gov:8887/chan-6082_l/index.m3u8"
-    },
-    {
-      "id": 5955,
-      "roadway": "US-421",
-      "direction": "Southbound",
-      "lat": 36.11324,
-      "lon": -80.12956,
-      "location": "CCTV09-I74-53.5W_US421",
-      "county": null,
-      "videoUrl": "https://cftse03.services.ncdot.gov:8887/chan-6083_l/index.m3u8"
     },
     {
       "id": 5956,
@@ -8662,16 +8682,6 @@
       "location": "CCTV05-I85-233N_US1",
       "county": null,
       "videoUrl": "https://cfsse10.services.ncdot.gov:8887/chan-6230_l/index.m3u8"
-    },
-    {
-      "id": 6027,
-      "roadway": "I-95",
-      "direction": "Northbound",
-      "lat": 35.00715,
-      "lon": -78.82025,
-      "location": "CCTV06-I95-49N_NC210",
-      "county": null,
-      "videoUrl": "https://cfese04.services.ncdot.gov:8887/chan-6231_l/index.m3u8"
     },
     {
       "id": 6028,
@@ -9994,6 +10004,16 @@
       "location": "CCTV13-I40-55E_PORTERSCOVE",
       "county": null,
       "videoUrl": "https://cfase06.services.ncdot.gov:8887/chan-5394_l/index.m3u8"
+    },
+    {
+      "id": 6235,
+      "roadway": "I-485",
+      "direction": "Westbound",
+      "lat": 35.06298,
+      "lon": -80.79919,
+      "location": "CCTV10-I485-58.8O",
+      "county": null,
+      "videoUrl": "https://cfmse07.services.ncdot.gov:8887/chan-6373_l/index.m3u8"
     }
   ]
 }
