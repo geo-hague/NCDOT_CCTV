@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T15:56:41.197Z",
+  "updated": "2026-11-30T19:24:50.582Z",
   "count": 993,
   "cameras": [
     {
@@ -840,7 +840,8 @@
       "lon": -80.86571,
       "location": "CCTV10-I277-1S",
       "county": null,
-      "videoUrl": "https://cfmse03.services.ncdot.gov:8887/chan-5235_l/index.m3u8"
+      "videoUrl": "https://cfmse03.services.ncdot.gov:8887/chan-5235_l/index.m3u8",
+      "token": "b9a600f4d5b1e39ed8eb933ff567bc7c4b8a34c7b365d9a72e28cac8124a1648"
     },
     {
       "id": 4120,
@@ -1300,7 +1301,8 @@
       "lon": -80.84286,
       "location": "CCTV10-I277-3.9",
       "county": null,
-      "videoUrl": "https://cfmse05.services.ncdot.gov:8887/chan-5297_l/index.m3u8"
+      "videoUrl": "https://cfmse05.services.ncdot.gov:8887/chan-5297_l/index.m3u8",
+      "token": "dd2fab2f2eb63482a954f71e0f93a3c3f1bd4798186d97c61a402cea8fd78085"
     },
     {
       "id": 4181,
@@ -1460,7 +1462,8 @@
       "lon": -82.6037,
       "location": "CCTV13-I26-31W_POND",
       "county": null,
-      "videoUrl": "https://cfase02.services.ncdot.gov:8887/chan-5373_l/index.m3u8"
+      "videoUrl": "https://cfase02.services.ncdot.gov:8887/chan-5373_l/index.m3u8",
+      "token": "89b6e70c8e2ece1f35bfaa516175d0e496a4b94f6666856773e34604218606c3"
     },
     {
       "id": 4207,
@@ -1470,7 +1473,8 @@
       "lon": -82.603,
       "location": "CCTV13-I26-33E_BREVARD",
       "county": null,
-      "videoUrl": "https://cfase03.services.ncdot.gov:8887/chan-5374_l/index.m3u8"
+      "videoUrl": "https://cfase03.services.ncdot.gov:8887/chan-5374_l/index.m3u8",
+      "token": "f9b26f952e328d8a57e41b518143eaea9e910748f30808a8f69a68c2c2741395"
     },
     {
       "id": 4210,
@@ -1480,7 +1484,8 @@
       "lon": -82.5361,
       "location": "CCTV13-I26-40E_AIRPORT",
       "county": null,
-      "videoUrl": "https://cfase04.services.ncdot.gov:8887/chan-5381_l/index.m3u8"
+      "videoUrl": "https://cfase04.services.ncdot.gov:8887/chan-5381_l/index.m3u8",
+      "token": "b65cacc0016c819076029be9335fb456fddf70fc9ce2cce8b9c7305d23852b07"
     },
     {
       "id": 4212,
@@ -2190,7 +2195,8 @@
       "lon": -82.59182,
       "location": "CCTV13-I26-34W_FERRY",
       "county": null,
-      "videoUrl": "https://cfase04.services.ncdot.gov:8887/chan-5375_l/index.m3u8"
+      "videoUrl": "https://cfase04.services.ncdot.gov:8887/chan-5375_l/index.m3u8",
+      "token": "3692faf375431932de8694100298c5231f0bbd9032d536fb6fb980372b7d5e40"
     },
     {
       "id": 4839,
@@ -2200,7 +2206,8 @@
       "lon": -82.57179,
       "location": "PCCTV13-I26-35M",
       "county": null,
-      "videoUrl": "https://cfsse11.services.ncdot.gov:8887/chan-5376_l/index.m3u8"
+      "videoUrl": "https://cfsse11.services.ncdot.gov:8887/chan-5376_l/index.m3u8",
+      "token": "a18d2ff50ebfa553e4f3cd9b7de23f35ef64da6b39afbbf038b1731779abf57f"
     },
     {
       "id": 4841,
@@ -2210,7 +2217,8 @@
       "lon": -82.57293,
       "location": "PCCTV13-I26-27",
       "county": null,
-      "videoUrl": "https://cfsse13.services.ncdot.gov:8887/chan-5380_l/index.m3u8"
+      "videoUrl": "https://cfsse13.services.ncdot.gov:8887/chan-5380_l/index.m3u8",
+      "token": "a382532c1575650caccae97b8e752506dbdf514b7a32de66d97dda92de2e121b"
     },
     {
       "id": 4842,
@@ -2340,7 +2348,8 @@
       "lon": -82.52782,
       "location": "CCTV14-I26-42.2E",
       "county": null,
-      "videoUrl": "https://cfase04.services.ncdot.gov:8887/chan-5432_l/index.m3u8"
+      "videoUrl": "https://cfase04.services.ncdot.gov:8887/chan-5432_l/index.m3u8",
+      "token": "55ae6673670cf90ebeb667ded2c005e11af7500636aae39ad49b4cae8df10ec5"
     },
     {
       "id": 4869,
@@ -2360,7 +2369,8 @@
       "lon": -82.43322,
       "location": "CCTV14-US64-HIGHLANDS",
       "county": null,
-      "videoUrl": "https://cfase06.services.ncdot.gov:8887/chan-5435_l/index.m3u8"
+      "videoUrl": "https://cfase06.services.ncdot.gov:8887/chan-5435_l/index.m3u8",
+      "token": "1b9f58c5955812c09642904002fa80270a93b8921b8a4300e3f1244dff626afe"
     },
     {
       "id": 4872,
@@ -2370,7 +2380,8 @@
       "lon": -82.44874,
       "location": "CCTV14-US64-LINDAVISTA",
       "county": null,
-      "videoUrl": "https://cfase01.services.ncdot.gov:8887/chan-5436_l/index.m3u8"
+      "videoUrl": "https://cfase01.services.ncdot.gov:8887/chan-5436_l/index.m3u8",
+      "token": "16a49df177aab0c951cb6373485e03caecf472e3c02cd8bb7ecd31dc46be31d9"
     },
     {
       "id": 4873,
@@ -2380,8 +2391,7 @@
       "lon": -82.45974,
       "location": "CCTV14-US64-E_US25BUS_S",
       "county": null,
-      "videoUrl": "https://cfase02.services.ncdot.gov:8887/chan-5437_l/index.m3u8",
-      "token": "b0b8d96796c17011e3f98abcd767b8ad8e21c7f53ffb9df9e2f8fc73136f9d7d"
+      "videoUrl": "https://cfase02.services.ncdot.gov:8887/chan-5437_l/index.m3u8"
     },
     {
       "id": 4874,
@@ -2411,7 +2421,8 @@
       "lon": -82.50865,
       "location": "CCTV14-I26-44E_US25",
       "county": null,
-      "videoUrl": "https://cfase03.services.ncdot.gov:8887/chan-5440_l/index.m3u8"
+      "videoUrl": "https://cfase03.services.ncdot.gov:8887/chan-5440_l/index.m3u8",
+      "token": "65030ed707ecc50ae6aa76a05cee63156249233b3d47f3ddfad78e940d6213fc"
     },
     {
       "id": 4878,
@@ -2421,7 +2432,8 @@
       "lon": -82.43981,
       "location": "CCTV14-I26-49W_US64",
       "county": null,
-      "videoUrl": "https://cfase02.services.ncdot.gov:8887/chan-5443_l/index.m3u8"
+      "videoUrl": "https://cfase02.services.ncdot.gov:8887/chan-5443_l/index.m3u8",
+      "token": "ec4b47f7cc2f04d1a268eeeafdd6c6d0e36e88fe369de9004256af02b1e2bf91"
     },
     {
       "id": 4879,
@@ -2431,7 +2443,8 @@
       "lon": -82.24262,
       "location": "CCTV14-I26-64.5W",
       "county": null,
-      "videoUrl": "https://cfsse03.services.ncdot.gov:8887/chan-5444_l/index.m3u8"
+      "videoUrl": "https://cfsse03.services.ncdot.gov:8887/chan-5444_l/index.m3u8",
+      "token": "58093a97cf626bd312a64ec5d9e89f20365515b9bde218480fd3258e26517d76"
     },
     {
       "id": 4880,
@@ -2441,7 +2454,8 @@
       "lon": -82.20816,
       "location": "CCTV14-I26-66.5W",
       "county": null,
-      "videoUrl": "https://cfase05.services.ncdot.gov:8887/chan-5445_l/index.m3u8"
+      "videoUrl": "https://cfase05.services.ncdot.gov:8887/chan-5445_l/index.m3u8",
+      "token": "b2934882c187d4879fc6481df63b0427031f892a591f3a686733ee0518af22c0"
     },
     {
       "id": 4881,
@@ -2451,7 +2465,8 @@
       "lon": -82.22214,
       "location": "CCTV14-I26-65.6W",
       "county": null,
-      "videoUrl": "https://cfase03.services.ncdot.gov:8887/chan-5446_l/index.m3u8"
+      "videoUrl": "https://cfase03.services.ncdot.gov:8887/chan-5446_l/index.m3u8",
+      "token": "1831b70943fcbee3ae6ad5a4c1df8b4583c90285a6cbc408bcfc423d07cb3fbd"
     },
     {
       "id": 5052,
@@ -2621,7 +2636,8 @@
       "lon": -82.58282,
       "location": "CCTV13-I26-23E",
       "county": null,
-      "videoUrl": "https://cfase06.services.ncdot.gov:8887/chan-5371_l/index.m3u8"
+      "videoUrl": "https://cfase06.services.ncdot.gov:8887/chan-5371_l/index.m3u8",
+      "token": "893e64208e363b561f30ef9ea72fb58aa6af7e7105b366395b4dfae720a48278"
     },
     {
       "id": 5122,
@@ -2631,7 +2647,8 @@
       "lon": -82.57283,
       "location": "CCTV13-I26-25W_BROADWAY",
       "county": null,
-      "videoUrl": "https://cfase01.services.ncdot.gov:8887/chan-5372_l/index.m3u8"
+      "videoUrl": "https://cfase01.services.ncdot.gov:8887/chan-5372_l/index.m3u8",
+      "token": "e54d5f07d0ec5941e1b65a4e63c5341738e36ae85500058989cfb7b64f4808a9"
     },
     {
       "id": 5123,
@@ -2681,7 +2698,8 @@
       "lon": -82.40648,
       "location": "CCTV14-I26-53W_UPWARD",
       "county": null,
-      "videoUrl": "https://cfase03.services.ncdot.gov:8887/chan-6276_l/index.m3u8"
+      "videoUrl": "https://cfase03.services.ncdot.gov:8887/chan-6276_l/index.m3u8",
+      "token": "e15dd00e208cebca74ef8e6e88337ac133ba28d951574dcf93bd06ee6e2a0869"
     },
     {
       "id": 5133,
@@ -2791,7 +2809,8 @@
       "lon": -82.39968,
       "location": "CCTV14-I26-54.2S_US25",
       "county": null,
-      "videoUrl": "https://cfsse05.services.ncdot.gov:8887/chan-6327_l/index.m3u8"
+      "videoUrl": "https://cfsse05.services.ncdot.gov:8887/chan-6327_l/index.m3u8",
+      "token": "9f999675c5ab3a1dd560317251b7e79927285a17f4146b297b5ee750d90742bb"
     },
     {
       "id": 5265,
@@ -2801,7 +2820,8 @@
       "lon": -82.32814,
       "location": "CCTV14-I26-59N_HOLBERTCOVE",
       "county": null,
-      "videoUrl": "https://cfsse05.services.ncdot.gov:8887/chan-6328_l/index.m3u8"
+      "videoUrl": "https://cfsse05.services.ncdot.gov:8887/chan-6328_l/index.m3u8",
+      "token": "1b0b9828ef6c073ba39202b32c64b39d589ad4e2910ed5b8d8a97ad9403ee019"
     },
     {
       "id": 5266,
@@ -2811,7 +2831,8 @@
       "lon": -82.58195,
       "location": "CCTV13-I26-21E",
       "county": null,
-      "videoUrl": "https://cfase03.services.ncdot.gov:8887/chan-6329_l/index.m3u8"
+      "videoUrl": "https://cfase03.services.ncdot.gov:8887/chan-6329_l/index.m3u8",
+      "token": "06f92fc31d0ef3d688ccd584d7c7e013e90959c0beda9fe27334b72b4ff88849"
     },
     {
       "id": 5269,
@@ -2821,7 +2842,8 @@
       "lon": -82.54248,
       "location": "CCTV13-I26-39.6E",
       "county": null,
-      "videoUrl": "https://cfase02.services.ncdot.gov:8887/chan-6332_l/index.m3u8"
+      "videoUrl": "https://cfase02.services.ncdot.gov:8887/chan-6332_l/index.m3u8",
+      "token": "46f41776b4fa63d6d47597623aac38c828a8309ef32d890040c56e5d3655cf43"
     },
     {
       "id": 5275,
@@ -2941,8 +2963,7 @@
       "lon": -76.07586,
       "location": "CCTV01-NC168-8.5W_NC34",
       "county": null,
-      "videoUrl": "https://cfese01.services.ncdot.gov:8887/chan-5312_l/index.m3u8",
-      "token": "2052042d0a891760c56c0d86cf22d2eefbf84a55a9bc90dd56dcc70fdae152f5"
+      "videoUrl": "https://cfese01.services.ncdot.gov:8887/chan-5312_l/index.m3u8"
     },
     {
       "id": 5300,
@@ -3062,7 +3083,8 @@
       "lon": -76.57941,
       "location": "CCTV01-US64-546M",
       "county": null,
-      "videoUrl": "https://cfese04.services.ncdot.gov:8887/chan-5331_l/index.m3u8"
+      "videoUrl": "https://cfese04.services.ncdot.gov:8887/chan-5331_l/index.m3u8",
+      "token": "e31b0c5bf4ad18395962b6766571d586060d550cbc6f7568fcc9bd1dd552ab99"
     },
     {
       "id": 5312,
@@ -3072,7 +3094,8 @@
       "lon": -76.47404,
       "location": "CCTV01-US64-552M",
       "county": null,
-      "videoUrl": "https://cfese04.services.ncdot.gov:8887/chan-5343_l/index.m3u8"
+      "videoUrl": "https://cfese04.services.ncdot.gov:8887/chan-5343_l/index.m3u8",
+      "token": "406c157ec2e0f2012c3af391c1e23b7c2ac35dbbbe3a54e813533bfdb9970f38"
     },
     {
       "id": 5313,
@@ -3082,7 +3105,8 @@
       "lon": -76.01067,
       "location": "CCTV01-US64-E_ALLIGATORBRIDGE",
       "county": null,
-      "videoUrl": "https://cfsse08.services.ncdot.gov:8887/chan-5355_l/index.m3u8"
+      "videoUrl": "https://cfsse08.services.ncdot.gov:8887/chan-5355_l/index.m3u8",
+      "token": "3b7063980b7e64e0749d0e3ed54a1866bf160e35bfb9201bae417b19db76c09a"
     },
     {
       "id": 5315,
@@ -3092,7 +3116,8 @@
       "lon": -75.66166,
       "location": "CCTV01-US64-W_US64BYP",
       "county": null,
-      "videoUrl": "https://cfsse10.services.ncdot.gov:8887/chan-5363_l/index.m3u8"
+      "videoUrl": "https://cfsse10.services.ncdot.gov:8887/chan-5363_l/index.m3u8",
+      "token": "45f4bc3ec87bd1863eadbcb8428d7b75062d400494ef300a716ff9a05e28f17c"
     },
     {
       "id": 5316,
@@ -3162,8 +3187,7 @@
       "lon": -75.8044,
       "location": "CCTV01-NC12-N_CURRITUCKCLUB",
       "county": null,
-      "videoUrl": "https://cfese03.services.ncdot.gov:8887/chan-6182_l/index.m3u8",
-      "token": "6c979163d520643e72117fddf280a369515c55a11e0c21570d884dc7d6b68776"
+      "videoUrl": "https://cfese03.services.ncdot.gov:8887/chan-6182_l/index.m3u8"
     },
     {
       "id": 5346,
@@ -3173,8 +3197,7 @@
       "lon": -75.81759,
       "location": "CCTV01-NC12-N_ALBACORE",
       "county": null,
-      "videoUrl": "https://cfese04.services.ncdot.gov:8887/chan-6183_l/index.m3u8",
-      "token": "1110c0dec0febb14083ffaf752ce360200865dd7fb14b0995f70ac99eba79bb0"
+      "videoUrl": "https://cfese04.services.ncdot.gov:8887/chan-6183_l/index.m3u8"
     },
     {
       "id": 5348,
@@ -3184,8 +3207,7 @@
       "lon": -76.1928,
       "location": "CCTV01-NC168-S_VALINE",
       "county": null,
-      "videoUrl": "https://cfese05.services.ncdot.gov:8887/chan-6185_l/index.m3u8",
-      "token": "c710f4cd1983e7318f818f0625c37404d6059c9f1394ab3c48dbe5737ec08a5f"
+      "videoUrl": "https://cfese05.services.ncdot.gov:8887/chan-6185_l/index.m3u8"
     },
     {
       "id": 5349,
@@ -3195,8 +3217,7 @@
       "lon": -75.71454,
       "location": "CCTV01-NC12-1.5S_US158",
       "county": null,
-      "videoUrl": "https://cfese06.services.ncdot.gov:8887/chan-6200_l/index.m3u8",
-      "token": "d15a15f49cb4968113e6ac6d66eec088648672d658416051346387360b9eb5fd"
+      "videoUrl": "https://cfese06.services.ncdot.gov:8887/chan-6200_l/index.m3u8"
     },
     {
       "id": 5350,
@@ -3206,8 +3227,7 @@
       "lon": -75.72013,
       "location": "CCTV01-NC12-N_CHICKAHAUK",
       "county": null,
-      "videoUrl": "https://cfese06.services.ncdot.gov:8887/chan-6201_l/index.m3u8",
-      "token": "9ca98870df1f01c5937e8958dd1806ad47d2d5ae2dc66626fd8ddc36510ce238"
+      "videoUrl": "https://cfese06.services.ncdot.gov:8887/chan-6201_l/index.m3u8"
     },
     {
       "id": 5351,
@@ -3217,8 +3237,7 @@
       "lon": -75.73992,
       "location": "CCTV01-NC12-S_HILLCREST",
       "county": null,
-      "videoUrl": "https://cfese05.services.ncdot.gov:8887/chan-6202_l/index.m3u8",
-      "token": "7196e57463d950b2446157d4643a4c0ba06368eee678a6f83ba8824c22435bac"
+      "videoUrl": "https://cfese05.services.ncdot.gov:8887/chan-6202_l/index.m3u8"
     },
     {
       "id": 5353,
@@ -3228,8 +3247,7 @@
       "lon": -75.72984,
       "location": "CCTV01-NC12-N_DOGWOOD",
       "county": null,
-      "videoUrl": "https://cfsse10.services.ncdot.gov:8887/chan-6215_l/index.m3u8",
-      "token": "8cd09981dd1894e64aba09f294dbb5b9a173c551bc19c5df674e5b69b205ff24"
+      "videoUrl": "https://cfsse10.services.ncdot.gov:8887/chan-6215_l/index.m3u8"
     },
     {
       "id": 5354,
@@ -3239,8 +3257,7 @@
       "lon": -76.17547,
       "location": "CCTV01-NC168-N_PUDDINRIDGE",
       "county": null,
-      "videoUrl": "https://cfese03.services.ncdot.gov:8887/chan-6217_l/index.m3u8",
-      "token": "6c98eab02a04f799a02bcaddcfcd1c303bb73312f082a315eebef0296b8ce06c"
+      "videoUrl": "https://cfese03.services.ncdot.gov:8887/chan-6217_l/index.m3u8"
     },
     {
       "id": 5355,
@@ -3250,8 +3267,7 @@
       "lon": -76.17023,
       "location": "CCTV01-NC168-S_MOYOCKCOMMONS",
       "county": null,
-      "videoUrl": "https://cfese02.services.ncdot.gov:8887/chan-6218_l/index.m3u8",
-      "token": "18c12f8d3fb2713b7df370b5cf2b4819a151c5126c840b4a30c8ff94b12afe94"
+      "videoUrl": "https://cfese02.services.ncdot.gov:8887/chan-6218_l/index.m3u8"
     },
     {
       "id": 5356,
@@ -3261,8 +3277,7 @@
       "lon": -76.14804,
       "location": "CCTV01-NC168-S_SURVEY",
       "county": null,
-      "videoUrl": "https://cfese05.services.ncdot.gov:8887/chan-6219_l/index.m3u8",
-      "token": "c820e0b2a9719ef2bc45f6652ab1e12ac8d6b36f090d7989209c8ee95ee9947f"
+      "videoUrl": "https://cfese05.services.ncdot.gov:8887/chan-6219_l/index.m3u8"
     },
     {
       "id": 5357,
@@ -3272,8 +3287,7 @@
       "lon": -75.51145,
       "location": "CCTV01-NC12-28S_CANALZONE",
       "county": null,
-      "videoUrl": "https://cfese06.services.ncdot.gov:8887/chan-6237_l/index.m3u8",
-      "token": "09eb5692de2fee72d1e4dee2bc3942d34ac08daa9bf2aca5fe203ecce0aa86bb"
+      "videoUrl": "https://cfese06.services.ncdot.gov:8887/chan-6237_l/index.m3u8"
     },
     {
       "id": 5358,
@@ -3283,8 +3297,7 @@
       "lon": -75.82076,
       "location": "CCTV01-NC12-76S_OCRACOKE_N",
       "county": null,
-      "videoUrl": "https://cfese05.services.ncdot.gov:8887/chan-6238_l/index.m3u8",
-      "token": "d3f1f8c5085c70497073e66fe6a8b002b23cb883164d0043399a7dccdb28d4a8"
+      "videoUrl": "https://cfese05.services.ncdot.gov:8887/chan-6238_l/index.m3u8"
     },
     {
       "id": 5359,
@@ -3294,8 +3307,7 @@
       "lon": -75.8438,
       "location": "CCTV01-NC12-77.5S_OCRACOKE_S",
       "county": null,
-      "videoUrl": "https://cfese04.services.ncdot.gov:8887/chan-6239_l/index.m3u8",
-      "token": "275380f85fcfe3012a67366c58263f1cf739143d5f09f6563dff3dd8250f63d5"
+      "videoUrl": "https://cfese04.services.ncdot.gov:8887/chan-6239_l/index.m3u8"
     },
     {
       "id": 5360,
@@ -3305,8 +3317,7 @@
       "lon": -75.65704,
       "location": "CCTV01-NC12-69.5S_HATTERASVIL",
       "county": null,
-      "videoUrl": "https://cfese06.services.ncdot.gov:8887/chan-6243_l/index.m3u8",
-      "token": "5f6b07733ba68b1dc7b54722433a8e36be4a151880487f7443f14e821c72e180"
+      "videoUrl": "https://cfese06.services.ncdot.gov:8887/chan-6243_l/index.m3u8"
     },
     {
       "id": 5361,
@@ -3316,8 +3327,7 @@
       "lon": -75.52022,
       "location": "CCTV01-NC12-N-OREGON_S",
       "county": null,
-      "videoUrl": "https://cfese05.services.ncdot.gov:8887/chan-6244_l/index.m3u8",
-      "token": "e7f6f544e9fb307a6a26e6be56a0822e68e77cb37b9c522a459664a14056b870"
+      "videoUrl": "https://cfese05.services.ncdot.gov:8887/chan-6244_l/index.m3u8"
     },
     {
       "id": 5362,
@@ -3327,8 +3337,7 @@
       "lon": -75.49321,
       "location": "CCTV01-NC12-S_PEAISLAND",
       "county": null,
-      "videoUrl": "https://cfese04.services.ncdot.gov:8887/chan-6245_l/index.m3u8",
-      "token": "dcf483c4fe512648a3b88370c7d35ff4b8b9c3490e3b52f372a4ba6b6fa9547f"
+      "videoUrl": "https://cfese04.services.ncdot.gov:8887/chan-6245_l/index.m3u8"
     },
     {
       "id": 5363,
@@ -3338,8 +3347,7 @@
       "lon": -75.51904,
       "location": "CCTV01-NC12-62S_BUXTON",
       "county": null,
-      "videoUrl": "https://cfese03.services.ncdot.gov:8887/chan-6246_l/index.m3u8",
-      "token": "399797c8ba67c15f80ada297eeea59104df0bb73b798e2db0a79979b4bf22890"
+      "videoUrl": "https://cfese03.services.ncdot.gov:8887/chan-6246_l/index.m3u8"
     },
     {
       "id": 5367,
@@ -3359,8 +3367,7 @@
       "lon": -75.53773,
       "location": "CCTV01-NC12-OREGON-INLET-BR",
       "county": null,
-      "videoUrl": "https://cfese05.services.ncdot.gov:8887/chan-6286_l/index.m3u8",
-      "token": "d7fce8541f2dd0fe7657dac2e97f116c5a452cb0583b8e1bd25f82fab54ae5d7"
+      "videoUrl": "https://cfese05.services.ncdot.gov:8887/chan-6286_l/index.m3u8"
     },
     {
       "id": 5370,
@@ -3370,8 +3377,7 @@
       "lon": -75.48098,
       "location": "CCTV01-NC12-ETHERIDGE-BR",
       "county": null,
-      "videoUrl": "https://cfese06.services.ncdot.gov:8887/chan-6288_l/index.m3u8",
-      "token": "7ca62449aff57ebc027dfad99ccdf2f113d44299fcaacb79f62dbb9c17fabf9f"
+      "videoUrl": "https://cfese06.services.ncdot.gov:8887/chan-6288_l/index.m3u8"
     },
     {
       "id": 5372,
@@ -3551,8 +3557,7 @@
       "lon": -76.73784,
       "location": "CCTV02-NC58-N_ATLBEACHCWA",
       "county": null,
-      "videoUrl": "https://cfese02.services.ncdot.gov:8887/chan-5468_l/index.m3u8",
-      "token": "69e6b9ee219a47502cbe39eea82febb3b7762d26f94be63b4fef9404ec1bfda7"
+      "videoUrl": "https://cfese02.services.ncdot.gov:8887/chan-5468_l/index.m3u8"
     },
     {
       "id": 5392,
@@ -4022,7 +4027,8 @@
       "lon": -78.16342,
       "location": "CCTV04-US64-446E_NC231",
       "county": null,
-      "videoUrl": "https://cfese02.services.ncdot.gov:8887/chan-5527_l/index.m3u8"
+      "videoUrl": "https://cfese02.services.ncdot.gov:8887/chan-5527_l/index.m3u8",
+      "token": "d6282e1f3c1367bb43294149a9a35d0fc4bd4a36ff522f7a8595c074a9b50443"
     },
     {
       "id": 5451,
@@ -4032,7 +4038,8 @@
       "lon": -78.0972,
       "location": "CCTV04-US64-450E_NC581",
       "county": null,
-      "videoUrl": "https://cfese03.services.ncdot.gov:8887/chan-5528_l/index.m3u8"
+      "videoUrl": "https://cfese03.services.ncdot.gov:8887/chan-5528_l/index.m3u8",
+      "token": "925b5c3e7b9be561eac812d33fb4634099158cada73ea2c7b66094c36c3c280e"
     },
     {
       "id": 5453,
@@ -4042,7 +4049,8 @@
       "lon": -77.97534,
       "location": "CCTV04-US64-459W_NC58",
       "county": null,
-      "videoUrl": "https://cfese06.services.ncdot.gov:8887/chan-5530_l/index.m3u8"
+      "videoUrl": "https://cfese06.services.ncdot.gov:8887/chan-5530_l/index.m3u8",
+      "token": "5ef793b339ad3f406ce9e804911a148c1a4eea1937271ffacc31d4144d7cb6aa"
     },
     {
       "id": 5454,
@@ -4062,7 +4070,8 @@
       "lon": -77.9377,
       "location": "CCTV04-US64-461E_REDOAK",
       "county": null,
-      "videoUrl": "https://cfese05.services.ncdot.gov:8887/chan-5532_l/index.m3u8"
+      "videoUrl": "https://cfese05.services.ncdot.gov:8887/chan-5532_l/index.m3u8",
+      "token": "d3488436b4a494342c1918f3785a28e1f5a134d2effe571dce8ec54b2a8044cd"
     },
     {
       "id": 5456,
@@ -4072,7 +4081,8 @@
       "lon": -77.89759,
       "location": "CCTV04-US64-463W_OLDCARRIAGE",
       "county": null,
-      "videoUrl": "https://cfese04.services.ncdot.gov:8887/chan-5533_l/index.m3u8"
+      "videoUrl": "https://cfese04.services.ncdot.gov:8887/chan-5533_l/index.m3u8",
+      "token": "4bd38763c6a00397f4c7945495fdf38351ac5f23bb073af1ca814760ee1efdab"
     },
     {
       "id": 5457,
@@ -4082,7 +4092,8 @@
       "lon": -77.6754,
       "location": "CCTV04-US64-478_KINGSBORO",
       "county": null,
-      "videoUrl": "https://cfese01.services.ncdot.gov:8887/chan-5534_l/index.m3u8"
+      "videoUrl": "https://cfese01.services.ncdot.gov:8887/chan-5534_l/index.m3u8",
+      "token": "4c70d4e37c13e3c8873a0b245659a23bcaef9f4f1be40eac7189a511e2cc56e4"
     },
     {
       "id": 5458,
@@ -4092,7 +4103,8 @@
       "lon": -77.58785,
       "location": "CCTV04-US64-484_NC122",
       "county": null,
-      "videoUrl": "https://cfese01.services.ncdot.gov:8887/chan-5535_l/index.m3u8"
+      "videoUrl": "https://cfese01.services.ncdot.gov:8887/chan-5535_l/index.m3u8",
+      "token": "d4a7b5d664fc251f868e9cb12606c7ccc7a522cb52425f6655cc05f10df9d8c9"
     },
     {
       "id": 5459,
@@ -4102,7 +4114,8 @@
       "lon": -77.54762,
       "location": "CCTV04-US64-485_US258",
       "county": null,
-      "videoUrl": "https://cfese01.services.ncdot.gov:8887/chan-5536_l/index.m3u8"
+      "videoUrl": "https://cfese01.services.ncdot.gov:8887/chan-5536_l/index.m3u8",
+      "token": "65e0cc1c96f9fb5433ce8b797547ff232c844406359985d027fe4b97fc5f9dc5"
     },
     {
       "id": 5461,
@@ -4112,7 +4125,8 @@
       "lon": -77.46108,
       "location": "CCTV04-US64-491E_CHINQUAPIN",
       "county": null,
-      "videoUrl": "https://cfese06.services.ncdot.gov:8887/chan-5538_l/index.m3u8"
+      "videoUrl": "https://cfese06.services.ncdot.gov:8887/chan-5538_l/index.m3u8",
+      "token": "5b6c54883baa767ac6e17140a360494592972914a50a335abe368a6d2850f10e"
     },
     {
       "id": 5462,
@@ -4122,7 +4136,8 @@
       "lon": -77.406844,
       "location": "CCTV04-US64-494E_NC42",
       "county": null,
-      "videoUrl": "https://cfese02.services.ncdot.gov:8887/chan-5539_l/index.m3u8"
+      "videoUrl": "https://cfese02.services.ncdot.gov:8887/chan-5539_l/index.m3u8",
+      "token": "b44d0aeddfa4c877b388dc64047e4c98b7cfdbff1a4f6df7f51b0a5b74f8aa00"
     },
     {
       "id": 5463,
@@ -4132,7 +4147,8 @@
       "lon": -77.373842,
       "location": "CCTV04-US64-496E_US13",
       "county": null,
-      "videoUrl": "https://cfese05.services.ncdot.gov:8887/chan-5540_l/index.m3u8"
+      "videoUrl": "https://cfese05.services.ncdot.gov:8887/chan-5540_l/index.m3u8",
+      "token": "9965c91a2f05ebf2d89b4f25608415ae78fe6f6f3536bf9c52b6866f7fe1760c"
     },
     {
       "id": 5464,
@@ -4432,7 +4448,8 @@
       "lon": -78.44161,
       "location": "CCTV05-I87-11S_WENDELLFALLS",
       "county": null,
-      "videoUrl": "https://cfsse11.services.ncdot.gov:8887/chan-5572_l/index.m3u8"
+      "videoUrl": "https://cfsse11.services.ncdot.gov:8887/chan-5572_l/index.m3u8",
+      "token": "510d6254e8630e0634538f06d714404ed3356b4fb7267f5b2de5f3e0329b322e"
     },
     {
       "id": 5496,
@@ -4442,7 +4459,8 @@
       "lon": -78.43135,
       "location": "CCTV05-I87-12.5S",
       "county": null,
-      "videoUrl": "https://cfsse12.services.ncdot.gov:8887/chan-5573_l/index.m3u8"
+      "videoUrl": "https://cfsse12.services.ncdot.gov:8887/chan-5573_l/index.m3u8",
+      "token": "c6ef4a5a45d742f3b8cb8f54cb845e433ff5b32cbdcb154fa79f8f26bd20e385"
     },
     {
       "id": 5497,
@@ -4452,7 +4470,8 @@
       "lon": -78.42809,
       "location": "CCTV05-I87-13S_US64BUS",
       "county": null,
-      "videoUrl": "https://cfsse13.services.ncdot.gov:8887/chan-5574_l/index.m3u8"
+      "videoUrl": "https://cfsse13.services.ncdot.gov:8887/chan-5574_l/index.m3u8",
+      "token": "e9d2a054c54a305f061e7ae815df81c7ae66c5bb791df56920a6a08fee4fb8f7"
     },
     {
       "id": 5498,
@@ -4462,7 +4481,8 @@
       "lon": -78.56044,
       "location": "CCTV05-I87-4N_NEWHOPE",
       "county": null,
-      "videoUrl": "https://cfsse01.services.ncdot.gov:8887/chan-5575_l/index.m3u8"
+      "videoUrl": "https://cfsse01.services.ncdot.gov:8887/chan-5575_l/index.m3u8",
+      "token": "4681f59d36cbd9982a59a193881d4ebd356619d7a22cd9af8347ac32697d86df"
     },
     {
       "id": 5499,
@@ -4472,7 +4492,8 @@
       "lon": -78.53481,
       "location": "CCTV05-I87-5S",
       "county": null,
-      "videoUrl": "https://cfsse02.services.ncdot.gov:8887/chan-5576_l/index.m3u8"
+      "videoUrl": "https://cfsse02.services.ncdot.gov:8887/chan-5576_l/index.m3u8",
+      "token": "39d0d2890574cd490e70f55c33acf7a1c4a4d9520805befeda73c580116749fd"
     },
     {
       "id": 5500,
@@ -4482,7 +4503,8 @@
       "lon": -78.52165,
       "location": "CCTV05-I87-6N_HODGE",
       "county": null,
-      "videoUrl": "https://cfsse03.services.ncdot.gov:8887/chan-5577_l/index.m3u8"
+      "videoUrl": "https://cfsse03.services.ncdot.gov:8887/chan-5577_l/index.m3u8",
+      "token": "994d73c19356d99d5509d11f6ce21a9df7f85dc39298803d4510545460584975"
     },
     {
       "id": 5501,
@@ -4502,7 +4524,8 @@
       "lon": -78.48766,
       "location": "CCTV05-I87-8S_BETHLEHEM",
       "county": null,
-      "videoUrl": "https://cfsse05.services.ncdot.gov:8887/chan-5579_l/index.m3u8"
+      "videoUrl": "https://cfsse05.services.ncdot.gov:8887/chan-5579_l/index.m3u8",
+      "token": "77117b7c3d6a7cf74a20aea9da37f61ae5670948605ca03649bbee4fa3d1f60b"
     },
     {
       "id": 5503,
@@ -4512,7 +4535,8 @@
       "lon": -78.4655,
       "location": "CCTV05-I87-9N_SMITHFIELD",
       "county": null,
-      "videoUrl": "https://cfsse06.services.ncdot.gov:8887/chan-5580_l/index.m3u8"
+      "videoUrl": "https://cfsse06.services.ncdot.gov:8887/chan-5580_l/index.m3u8",
+      "token": "c3a99b8a94a4fde9d35bd38a80603465d67bc2c7c125e7ec7ef53a4337bdb3de"
     },
     {
       "id": 5504,
@@ -4542,7 +4566,8 @@
       "lon": -78.92446,
       "location": "CCTV05-NC147-4.5N",
       "county": null,
-      "videoUrl": "https://cfsse04.services.ncdot.gov:8887/chan-5591_l/index.m3u8"
+      "videoUrl": "https://cfsse04.services.ncdot.gov:8887/chan-5591_l/index.m3u8",
+      "token": "a4328373af11405ab677fec08e42793000d9b3c4ea6be126ea27a1228922aa42"
     },
     {
       "id": 5517,
@@ -4552,8 +4577,7 @@
       "lon": -78.89262,
       "location": "CCTV05-NC540-63.9E_MORRISVILLE",
       "county": null,
-      "videoUrl": "https://cfsse07.services.ncdot.gov:8887/chan-5594_l/index.m3u8",
-      "token": "e7eaed51f1aa951227586871c3108adc51f745c450f0bf52d0f3527e01917906"
+      "videoUrl": "https://cfsse07.services.ncdot.gov:8887/chan-5594_l/index.m3u8"
     },
     {
       "id": 5518,
@@ -4563,8 +4587,7 @@
       "lon": -78.89388,
       "location": "CCTV05-NC540_US64",
       "county": null,
-      "videoUrl": "https://cfsse08.services.ncdot.gov:8887/chan-5595_l/index.m3u8",
-      "token": "3ef398fc6e801d350733590266df5518100778ce6b16e9d3f75bb7af33dcc953"
+      "videoUrl": "https://cfsse08.services.ncdot.gov:8887/chan-5595_l/index.m3u8"
     },
     {
       "id": 5519,
@@ -4574,8 +4597,7 @@
       "lon": -78.84091,
       "location": "CCTV05-NC540-53.8E_NC55BYP",
       "county": null,
-      "videoUrl": "https://cfsse09.services.ncdot.gov:8887/chan-5596_l/index.m3u8",
-      "token": "b387769096bac7496961777c27d13827bca990d8caa91545c0bdf9dbe9056048"
+      "videoUrl": "https://cfsse09.services.ncdot.gov:8887/chan-5596_l/index.m3u8"
     },
     {
       "id": 5520,
@@ -4585,8 +4607,7 @@
       "lon": -78.84384,
       "location": "CCTV05-NC540-54.0E_NC55BYP",
       "county": null,
-      "videoUrl": "https://cfsse10.services.ncdot.gov:8887/chan-5597_l/index.m3u8",
-      "token": "e73f54b7e97b03461a2b01e3319af0c5d6a43db1d3373c03b8c273891075ef04"
+      "videoUrl": "https://cfsse10.services.ncdot.gov:8887/chan-5597_l/index.m3u8"
     },
     {
       "id": 5521,
@@ -4596,8 +4617,7 @@
       "lon": -78.86158,
       "location": "CCTV05-NC540-55.0E_VERIDEA",
       "county": null,
-      "videoUrl": "https://cfsse11.services.ncdot.gov:8887/chan-5598_l/index.m3u8",
-      "token": "b6f6605ac7e9d9cb6b0dab0df3546630fa54898ad25b5182b1f63cd39dd1758b"
+      "videoUrl": "https://cfsse11.services.ncdot.gov:8887/chan-5598_l/index.m3u8"
     },
     {
       "id": 5522,
@@ -4607,8 +4627,7 @@
       "lon": -78.87178,
       "location": "CCTV05-NC540-55.8E_US1",
       "county": null,
-      "videoUrl": "https://cfsse12.services.ncdot.gov:8887/chan-5599_l/index.m3u8",
-      "token": "ada81f9ebf187f4e09f121ad86c10ebecf884b4f6c0dc442e01d42b6e2875b92"
+      "videoUrl": "https://cfsse12.services.ncdot.gov:8887/chan-5599_l/index.m3u8"
     },
     {
       "id": 5523,
@@ -4628,8 +4647,7 @@
       "lon": -78.87159,
       "location": "CCTV05-NC540-55.9W_US1",
       "county": null,
-      "videoUrl": "https://cfsse01.services.ncdot.gov:8887/chan-5601_l/index.m3u8",
-      "token": "ed54daf5e5d8dc7ee7f4dd110d13c86e6cb6d83f8ebd868aa2c2eadbe46e8286"
+      "videoUrl": "https://cfsse01.services.ncdot.gov:8887/chan-5601_l/index.m3u8"
     },
     {
       "id": 5525,
@@ -4649,8 +4667,7 @@
       "lon": -78.88686,
       "location": "CCTV05-NC540-57.7E_APEXBBQ",
       "county": null,
-      "videoUrl": "https://cfsse03.services.ncdot.gov:8887/chan-5603_l/index.m3u8",
-      "token": "64d101fa894541851ece8277c4ae85050227e075bd133cf6f201e08edbe1635d"
+      "videoUrl": "https://cfsse03.services.ncdot.gov:8887/chan-5603_l/index.m3u8"
     },
     {
       "id": 5527,
@@ -4660,8 +4677,7 @@
       "lon": -78.89229,
       "location": "CCTV05-NC540-58.5E_OLIVECHAPEL",
       "county": null,
-      "videoUrl": "https://cfsse04.services.ncdot.gov:8887/chan-5604_l/index.m3u8",
-      "token": "c27ef498bd456eed2521ff96c2430005465bcb86c60f4205e3402deef6baa22d"
+      "videoUrl": "https://cfsse04.services.ncdot.gov:8887/chan-5604_l/index.m3u8"
     },
     {
       "id": 5528,
@@ -4671,8 +4687,7 @@
       "lon": -78.89164,
       "location": "CCTV05-NC540-59.5W_US64",
       "county": null,
-      "videoUrl": "https://cfsse05.services.ncdot.gov:8887/chan-5605_l/index.m3u8",
-      "token": "7de8f00c470966508f895839b3982043251e6c3ebf76fdcbddfa3047c2241295"
+      "videoUrl": "https://cfsse05.services.ncdot.gov:8887/chan-5605_l/index.m3u8"
     },
     {
       "id": 5529,
@@ -4682,8 +4697,7 @@
       "lon": -78.88722,
       "location": "CCTV05-NC540-61.0E_ROBERTS",
       "county": null,
-      "videoUrl": "https://cfsse06.services.ncdot.gov:8887/chan-5606_l/index.m3u8",
-      "token": "b2d5857fe015faae2dd61f9819a4b89a92cbb81c753161267b88b78e12212bbd"
+      "videoUrl": "https://cfsse06.services.ncdot.gov:8887/chan-5606_l/index.m3u8"
     },
     {
       "id": 5530,
@@ -4693,8 +4707,7 @@
       "lon": -78.88591,
       "location": "CCTV05-NC540-62.1W_GREENLEVEL",
       "county": null,
-      "videoUrl": "https://cfsse07.services.ncdot.gov:8887/chan-5607_l/index.m3u8",
-      "token": "0cd06fd1bc6b541c43f465295270d43f1c76bc430a12a13b611c21cc2c928c77"
+      "videoUrl": "https://cfsse07.services.ncdot.gov:8887/chan-5607_l/index.m3u8"
     },
     {
       "id": 5531,
@@ -4704,8 +4717,7 @@
       "lon": -78.8917,
       "location": "CCTV05-NC540-63.4E_GREENHOPE",
       "county": null,
-      "videoUrl": "https://cfsse08.services.ncdot.gov:8887/chan-5608_l/index.m3u8",
-      "token": "ce33e4d78a39834c5219b474c6297071080d49adee9004340eb335c0172b6e86"
+      "videoUrl": "https://cfsse08.services.ncdot.gov:8887/chan-5608_l/index.m3u8"
     },
     {
       "id": 5532,
@@ -4715,8 +4727,7 @@
       "lon": -78.89337,
       "location": "CCTV05-NC540-65.6E_CARPFIRE",
       "county": null,
-      "videoUrl": "https://cfsse09.services.ncdot.gov:8887/chan-5609_l/index.m3u8",
-      "token": "8f1e9d66cea44eb44217397e62b9a10777bbe2132b4a4805994dcc549fa0d806"
+      "videoUrl": "https://cfsse09.services.ncdot.gov:8887/chan-5609_l/index.m3u8"
     },
     {
       "id": 5533,
@@ -4736,8 +4747,7 @@
       "lon": -78.89308,
       "location": "CCTV05-NC540-65.6E_MCCRIMMON",
       "county": null,
-      "videoUrl": "https://cfsse11.services.ncdot.gov:8887/chan-5611_l/index.m3u8",
-      "token": "c59b467fb23f81f5086cb85ac6b9ea4a0dbfafc2d20952d49184534741f0ee26"
+      "videoUrl": "https://cfsse11.services.ncdot.gov:8887/chan-5611_l/index.m3u8"
     },
     {
       "id": 5535,
@@ -4747,8 +4757,7 @@
       "lon": -78.88673,
       "location": "CCTV05-NC540-66.2E_NC55",
       "county": null,
-      "videoUrl": "https://cfsse12.services.ncdot.gov:8887/chan-5612_l/index.m3u8",
-      "token": "1bd3abd3262bf8129c6bb6fad9ff4ba9687e85a9df40f512ae036074a0e1d23e"
+      "videoUrl": "https://cfsse12.services.ncdot.gov:8887/chan-5612_l/index.m3u8"
     },
     {
       "id": 5536,
@@ -4758,8 +4767,7 @@
       "lon": -78.88369,
       "location": "CCTV05-NC540-66.4E_NC55",
       "county": null,
-      "videoUrl": "https://cfsse13.services.ncdot.gov:8887/chan-5613_l/index.m3u8",
-      "token": "07653b5449bbd7431413a2fea23b00996318db6537ef63ce75e66b4700b2e040"
+      "videoUrl": "https://cfsse13.services.ncdot.gov:8887/chan-5613_l/index.m3u8"
     },
     {
       "id": 5537,
@@ -4769,8 +4777,7 @@
       "lon": -78.86357,
       "location": "CCTV05-NC540-67.7E_DAVIS",
       "county": null,
-      "videoUrl": "https://cfsse01.services.ncdot.gov:8887/chan-5614_l/index.m3u8",
-      "token": "a439c2899428987afcb7f996ce0f4fa6397ad2c2d7e38c40971476d5761e6866"
+      "videoUrl": "https://cfsse01.services.ncdot.gov:8887/chan-5614_l/index.m3u8"
     },
     {
       "id": 5539,
@@ -4780,8 +4787,7 @@
       "lon": -78.84507,
       "location": "CCTV05-NC540-69W_NC54",
       "county": null,
-      "videoUrl": "https://cfsse03.services.ncdot.gov:8887/chan-5616_l/index.m3u8",
-      "token": "563ad4bc13704eee22f0c09e0d8ab657ede105521d0a16a9a3c74744f549da06"
+      "videoUrl": "https://cfsse03.services.ncdot.gov:8887/chan-5616_l/index.m3u8"
     },
     {
       "id": 5540,
@@ -4941,7 +4947,8 @@
       "lon": -78.39973,
       "location": "CCTV05-US64-431W_EDGEMONT",
       "county": null,
-      "videoUrl": "https://cfsse08.services.ncdot.gov:8887/chan-5635_l/index.m3u8"
+      "videoUrl": "https://cfsse08.services.ncdot.gov:8887/chan-5635_l/index.m3u8",
+      "token": "1ac090b26c466b1ef891bcb78d1fc17132e0b4ec4865037418c1dff72f3d7645"
     },
     {
       "id": 5558,
@@ -4961,8 +4968,7 @@
       "lon": -78.34409,
       "location": "CCTV05-US64-434W",
       "county": null,
-      "videoUrl": "https://cfsse09.services.ncdot.gov:8887/chan-5637_l/index.m3u8",
-      "token": "fba8de8e1ccc230a7ff5832f70a2717820341a73e673b9015ca5cb19e65c46ba"
+      "videoUrl": "https://cfsse09.services.ncdot.gov:8887/chan-5637_l/index.m3u8"
     },
     {
       "id": 5560,
@@ -5012,8 +5018,7 @@
       "lon": -78.53459,
       "location": "CCTV05-US64BUS-W_OLDMILBURNIE",
       "county": null,
-      "videoUrl": "https://cfsse02.services.ncdot.gov:8887/chan-5642_l/index.m3u8",
-      "token": "0ec2ce1c065a285140bd7974afa7da3653126040528efa8f0f84b665a21e2895"
+      "videoUrl": "https://cfsse02.services.ncdot.gov:8887/chan-5642_l/index.m3u8"
     },
     {
       "id": 5565,
@@ -5023,7 +5028,8 @@
       "lon": -78.54861,
       "location": "CCTV05-US64BUS-E_ROGERS",
       "county": null,
-      "videoUrl": "https://cfsse03.services.ncdot.gov:8887/chan-5643_l/index.m3u8"
+      "videoUrl": "https://cfsse03.services.ncdot.gov:8887/chan-5643_l/index.m3u8",
+      "token": "8e15c3cbc20d79ef8d37a1a73fd34c9c3165e78ef304fe6b125cc4bf89141d65"
     },
     {
       "id": 5566,
@@ -5033,7 +5039,8 @@
       "lon": -78.48727,
       "location": "CCTV05-US64BUS-E_SMITHFIELD",
       "county": null,
-      "videoUrl": "https://cfsse04.services.ncdot.gov:8887/chan-5644_l/index.m3u8"
+      "videoUrl": "https://cfsse04.services.ncdot.gov:8887/chan-5644_l/index.m3u8",
+      "token": "4ebb6d4a96755ed4b3ed64a72b52502d91abbececbc976eb556b6b7b73401e3f"
     },
     {
       "id": 5567,
@@ -5043,7 +5050,8 @@
       "lon": -78.56306,
       "location": "CCTV05-US64BUS-W_NEWHOPE",
       "county": null,
-      "videoUrl": "https://cfsse05.services.ncdot.gov:8887/chan-5645_l/index.m3u8"
+      "videoUrl": "https://cfsse05.services.ncdot.gov:8887/chan-5645_l/index.m3u8",
+      "token": "e694a37c40ff4157b15ee66d39f4915d2f7775ad93fe5c1e559c2cdc59c0bbe9"
     },
     {
       "id": 5568,
@@ -5173,8 +5181,7 @@
       "lon": -78.6807,
       "location": "CCTV05-US70-NC50_1",
       "county": null,
-      "videoUrl": "https://cfsse08.services.ncdot.gov:8887/chan-5661_l/index.m3u8",
-      "token": "4c28ac4439a852a8635adb37b2b47dba08b07047dda2822ef40288a9546d24c1"
+      "videoUrl": "https://cfsse08.services.ncdot.gov:8887/chan-5661_l/index.m3u8"
     },
     {
       "id": 5584,
@@ -5184,8 +5191,7 @@
       "lon": -78.6807,
       "location": "CCTV05-US70-NC50_2",
       "county": null,
-      "videoUrl": "https://cfsse10.services.ncdot.gov:8887/chan-5662_l/index.m3u8",
-      "token": "6a9c3d4a6108277e68dbbbe1cd3d8ca84ad28a20cdb2788f7c63fc02c76359a9"
+      "videoUrl": "https://cfsse10.services.ncdot.gov:8887/chan-5662_l/index.m3u8"
     },
     {
       "id": 5585,
@@ -5995,8 +6001,7 @@
       "lon": -79.11009,
       "location": "CCTV06-I74-209N_I95",
       "county": null,
-      "videoUrl": "https://cfese01.services.ncdot.gov:8887/chan-5762_l/index.m3u8",
-      "token": "5e2d771a7c8cceb9b428e0ef429e085751feafc16ea304da311dc8200add0c65"
+      "videoUrl": "https://cfese01.services.ncdot.gov:8887/chan-5762_l/index.m3u8"
     },
     {
       "id": 5684,
@@ -6006,8 +6011,7 @@
       "lon": -79.088431,
       "location": "CCTV06-I74-210E_I74ALT",
       "county": null,
-      "videoUrl": "https://cfese06.services.ncdot.gov:8887/chan-5763_l/index.m3u8",
-      "token": "a1405eb0ddb4f59edd82dd6d7ded63f6665da69ea71cfed9dfee80b3f1864752"
+      "videoUrl": "https://cfese06.services.ncdot.gov:8887/chan-5763_l/index.m3u8"
     },
     {
       "id": 5686,
@@ -6207,8 +6211,7 @@
       "lon": -79.6923,
       "location": "CCTV07-I840-20M_CLAPPFARMS",
       "county": null,
-      "videoUrl": "https://cftse02.services.ncdot.gov:8887/chan-5805_l/index.m3u8",
-      "token": "dffaa4f2a78bd7f51f6d55e3d4814153518a20e7b633d5b860026029c7cdbf3e"
+      "videoUrl": "https://cftse02.services.ncdot.gov:8887/chan-5805_l/index.m3u8"
     },
     {
       "id": 5724,
@@ -6228,8 +6231,7 @@
       "lon": -79.90847,
       "location": "CCTV07-I73-107S_I840",
       "county": null,
-      "videoUrl": "https://cftse05.services.ncdot.gov:8887/chan-5808_l/index.m3u8",
-      "token": "3e7ee0d733b8647c4aea2ef8e2758f067ed663f9afc5f33ee06586bcc39a55bd"
+      "videoUrl": "https://cftse05.services.ncdot.gov:8887/chan-5808_l/index.m3u8"
     },
     {
       "id": 5727,
@@ -6239,8 +6241,7 @@
       "lon": -79.90286,
       "location": "CCTV07-I840-4W_FLEMING",
       "county": null,
-      "videoUrl": "https://cftse06.services.ncdot.gov:8887/chan-5809_l/index.m3u8",
-      "token": "1f4ae7d356ca23d65ceaf77867ee9739b0bf36966d5f29a19e05526e8cd5cbf4"
+      "videoUrl": "https://cftse06.services.ncdot.gov:8887/chan-5809_l/index.m3u8"
     },
     {
       "id": 5729,
@@ -6250,8 +6251,7 @@
       "lon": -79.88625,
       "location": "CCTV07-I840-5W_HORSEPENCREEK",
       "county": null,
-      "videoUrl": "https://cftse08.services.ncdot.gov:8887/chan-5811_l/index.m3u8",
-      "token": "bc5d71b2ceb00de8c8b9dddf962681c20800643ee8de394c71aaa1312d91d11b"
+      "videoUrl": "https://cftse08.services.ncdot.gov:8887/chan-5811_l/index.m3u8"
     },
     {
       "id": 5730,
@@ -6261,8 +6261,7 @@
       "lon": -79.86316,
       "location": "CCTV07-I840-6E_US220",
       "county": null,
-      "videoUrl": "https://cftse09.services.ncdot.gov:8887/chan-5812_l/index.m3u8",
-      "token": "cc609fe333e1024458b9be857ebbff3b54035fe3a9118aee82758eca1d7ba59f"
+      "videoUrl": "https://cftse09.services.ncdot.gov:8887/chan-5812_l/index.m3u8"
     },
     {
       "id": 5731,
@@ -6272,8 +6271,7 @@
       "lon": -79.84941,
       "location": "CCTV07-I840-6E_COTSWOLD",
       "county": null,
-      "videoUrl": "https://cftse11.services.ncdot.gov:8887/chan-5813_l/index.m3u8",
-      "token": "feb3be7255339b47b4c3f5b23b01b08fb85a8d7ba03ccb0f618266a625196012"
+      "videoUrl": "https://cftse11.services.ncdot.gov:8887/chan-5813_l/index.m3u8"
     },
     {
       "id": 5732,
@@ -6293,8 +6291,7 @@
       "lon": -79.86111,
       "location": "CCTV07-I840-6W_US220",
       "county": null,
-      "videoUrl": "https://cftse01.services.ncdot.gov:8887/chan-5816_l/index.m3u8",
-      "token": "5eaf4584c739c06073916cd7731a13c75a4bda112659b9ab478a768cadfd688f"
+      "videoUrl": "https://cftse01.services.ncdot.gov:8887/chan-5816_l/index.m3u8"
     },
     {
       "id": 5734,
@@ -6304,8 +6301,7 @@
       "lon": -79.83083,
       "location": "CCTV07-I840-8M_LAWNDALE-E",
       "county": null,
-      "videoUrl": "https://cftse02.services.ncdot.gov:8887/chan-5817_l/index.m3u8",
-      "token": "dcfef8a184149b35d8b759a650bf78de7bea5f5849b7dd2667b661299fb45388"
+      "videoUrl": "https://cftse02.services.ncdot.gov:8887/chan-5817_l/index.m3u8"
     },
     {
       "id": 5735,
@@ -6315,8 +6311,7 @@
       "lon": -79.83514,
       "location": "CCTV07-I840-8M_LAWNDALE-W",
       "county": null,
-      "videoUrl": "https://cftse03.services.ncdot.gov:8887/chan-5818_l/index.m3u8",
-      "token": "83189cce7c55b40ead95a895813a0b7203a33084ded8dbc8018a3f82f20c36c5"
+      "videoUrl": "https://cftse03.services.ncdot.gov:8887/chan-5818_l/index.m3u8"
     },
     {
       "id": 5736,
@@ -6326,8 +6321,7 @@
       "lon": -79.81426,
       "location": "CCTV07-I840-9W_LAKEJEANETTE",
       "county": null,
-      "videoUrl": "https://cftse04.services.ncdot.gov:8887/chan-5819_l/index.m3u8",
-      "token": "54cc381289ecc131d486f7e8e76cbb74bea0b8f22fc86850b3d97925fff64bff"
+      "videoUrl": "https://cftse04.services.ncdot.gov:8887/chan-5819_l/index.m3u8"
     },
     {
       "id": 5737,
@@ -7227,8 +7221,7 @@
       "lon": -79.78997,
       "location": "CCTV07-I840-10.5E_CHURCH",
       "county": null,
-      "videoUrl": "https://cftse09.services.ncdot.gov:8887/chan-5976_l/index.m3u8",
-      "token": "43ee4fd9f700c2a7868a743a05c58b1c41ec258074c13c61465b3622bb479843"
+      "videoUrl": "https://cftse09.services.ncdot.gov:8887/chan-5976_l/index.m3u8"
     },
     {
       "id": 5851,
@@ -7238,8 +7231,7 @@
       "lon": -79.79716,
       "location": "CCTV07-I840-10M_ELM",
       "county": null,
-      "videoUrl": "https://cftse10.services.ncdot.gov:8887/chan-5977_l/index.m3u8",
-      "token": "b892b34bf76eca4b62d8eb2392392374a57a3a6e36e69e4feadc819f57cc6656"
+      "videoUrl": "https://cftse10.services.ncdot.gov:8887/chan-5977_l/index.m3u8"
     },
     {
       "id": 5852,
@@ -7249,8 +7241,7 @@
       "lon": -79.76679,
       "location": "CCTV07-I840-11.5W",
       "county": null,
-      "videoUrl": "https://cftse02.services.ncdot.gov:8887/chan-5979_l/index.m3u8",
-      "token": "3084dad49729cffaf921ba7f400cd796bbe35ce0770778734d6899bbef67ff02"
+      "videoUrl": "https://cftse02.services.ncdot.gov:8887/chan-5979_l/index.m3u8"
     },
     {
       "id": 5853,
@@ -7260,8 +7251,7 @@
       "lon": -79.77597,
       "location": "CCTV07-I840-11W_YANCEYVILLE",
       "county": null,
-      "videoUrl": "https://cftse04.services.ncdot.gov:8887/chan-5980_l/index.m3u8",
-      "token": "3b0b6f131fbf882023d853b9b32b98e305d13b05f16d630e3345d9647ae0acca"
+      "videoUrl": "https://cftse04.services.ncdot.gov:8887/chan-5980_l/index.m3u8"
     },
     {
       "id": 5854,
@@ -7271,8 +7261,7 @@
       "lon": -79.75076,
       "location": "CCTV07-I840-12.5W",
       "county": null,
-      "videoUrl": "https://cftse05.services.ncdot.gov:8887/chan-5981_l/index.m3u8",
-      "token": "bfbd3d59af32390855d46ad3d2fb4611dd58e30ea1a8299cfef7499386e487c8"
+      "videoUrl": "https://cftse05.services.ncdot.gov:8887/chan-5981_l/index.m3u8"
     },
     {
       "id": 5855,
@@ -7282,8 +7271,7 @@
       "lon": -79.73794,
       "location": "CCTV07-I840-14E_US29S",
       "county": null,
-      "videoUrl": "https://cftse06.services.ncdot.gov:8887/chan-5982_l/index.m3u8",
-      "token": "7f655b90c6ea9afdccaf0ca7c68b208db49f1156634d28b3abab68c56d7cb816"
+      "videoUrl": "https://cftse06.services.ncdot.gov:8887/chan-5982_l/index.m3u8"
     },
     {
       "id": 5856,
@@ -7293,8 +7281,7 @@
       "lon": -79.73491,
       "location": "CCTV07-I840-14E_US29N",
       "county": null,
-      "videoUrl": "https://cftse07.services.ncdot.gov:8887/chan-5983_l/index.m3u8",
-      "token": "497ecd37f388d0941716361eb1a09fff0a876983c4b0210d43d960c35eec6191"
+      "videoUrl": "https://cftse07.services.ncdot.gov:8887/chan-5983_l/index.m3u8"
     },
     {
       "id": 5857,
@@ -7304,8 +7291,7 @@
       "lon": -79.72275,
       "location": "CCTV07-I840-15W_MCKNIGHTMILL",
       "county": null,
-      "videoUrl": "https://cftse08.services.ncdot.gov:8887/chan-5984_l/index.m3u8",
-      "token": "8e6b866177c9fa96305cfb3e47fd76729608cff87ce777056eecbb2c4a18bb9e"
+      "videoUrl": "https://cftse08.services.ncdot.gov:8887/chan-5984_l/index.m3u8"
     },
     {
       "id": 5858,
@@ -7315,8 +7301,7 @@
       "lon": -79.712,
       "location": "CCTV07-I840-16M_HINESCHAPEL",
       "county": null,
-      "videoUrl": "https://cftse11.services.ncdot.gov:8887/chan-5985_l/index.m3u8",
-      "token": "fdd2f8a35fd59ab809f0ec599b5ab5d668e7846679e10535a46d8535be106b60"
+      "videoUrl": "https://cftse11.services.ncdot.gov:8887/chan-5985_l/index.m3u8"
     },
     {
       "id": 5859,
@@ -7326,8 +7311,7 @@
       "lon": -79.7052,
       "location": "CCTV07-I840-17M",
       "county": null,
-      "videoUrl": "https://cftse01.services.ncdot.gov:8887/chan-5986_l/index.m3u8",
-      "token": "b57850c32f319062bf0b6966ef121efe5c6eb7c9abaa19f19b8a50620fa4af43"
+      "videoUrl": "https://cftse01.services.ncdot.gov:8887/chan-5986_l/index.m3u8"
     },
     {
       "id": 5860,
@@ -7337,8 +7321,7 @@
       "lon": -79.69598,
       "location": "CCTV07-I840-18W_HUFFINEMILL",
       "county": null,
-      "videoUrl": "https://cftse03.services.ncdot.gov:8887/chan-5987_l/index.m3u8",
-      "token": "2f50de0dfcbb7b28a61508c047a0e86c54c22291f0bd69239b4a5eed3ef90712"
+      "videoUrl": "https://cftse03.services.ncdot.gov:8887/chan-5987_l/index.m3u8"
     },
     {
       "id": 5861,
@@ -7348,8 +7331,7 @@
       "lon": -79.69795,
       "location": "CCTV07-I840-19E_US70",
       "county": null,
-      "videoUrl": "https://cftse09.services.ncdot.gov:8887/chan-5988_l/index.m3u8",
-      "token": "e450b9d3a573aa7e904f766d5bed619cfdc237f24b6b59b0df68b20009ab43a1"
+      "videoUrl": "https://cftse09.services.ncdot.gov:8887/chan-5988_l/index.m3u8"
     },
     {
       "id": 5862,
@@ -7559,8 +7541,7 @@
       "lon": -80.27026,
       "location": "CCTV09-I74-42.5W_STANLEYVILLE",
       "county": null,
-      "videoUrl": "https://cftse09.services.ncdot.gov:8887/chan-6024_l/index.m3u8",
-      "token": "7404da6ef45704d05e31c451de0abe56995bf1fed098eff55afde8be29a7b157"
+      "videoUrl": "https://cftse09.services.ncdot.gov:8887/chan-6024_l/index.m3u8"
     },
     {
       "id": 5897,
@@ -7570,8 +7551,7 @@
       "lon": -80.28056,
       "location": "CCTV09-I74-42W_NC66",
       "county": null,
-      "videoUrl": "https://cftse10.services.ncdot.gov:8887/chan-6025_l/index.m3u8",
-      "token": "c890034e6886e1a6c0ef0e08235ded659517aad1d65752e7f8d2a371c146171c"
+      "videoUrl": "https://cftse10.services.ncdot.gov:8887/chan-6025_l/index.m3u8"
     },
     {
       "id": 5898,
@@ -7581,8 +7561,7 @@
       "lon": -80.25451,
       "location": "CCTV09-I74-43.5W_NC8",
       "county": null,
-      "videoUrl": "https://cftse11.services.ncdot.gov:8887/chan-6026_l/index.m3u8",
-      "token": "fe747cdae09f3523cda1d750b6fcafca11cc748a5a17cc4d31acb8f9072ff351"
+      "videoUrl": "https://cftse11.services.ncdot.gov:8887/chan-6026_l/index.m3u8"
     },
     {
       "id": 5899,
@@ -7592,8 +7571,7 @@
       "lon": -80.24202,
       "location": "CCTV09-I74-44.5W_NC66",
       "county": null,
-      "videoUrl": "https://cftse12.services.ncdot.gov:8887/chan-6027_l/index.m3u8",
-      "token": "9f58c72047354f14a01c0ba8757b4203164790a949ae9d7e9f3dd951729e4bd2"
+      "videoUrl": "https://cftse12.services.ncdot.gov:8887/chan-6027_l/index.m3u8"
     },
     {
       "id": 5900,
@@ -7603,8 +7581,7 @@
       "lon": -80.24725,
       "location": "CCTV09-I74-44W_MERRYDALE",
       "county": null,
-      "videoUrl": "https://cftse02.services.ncdot.gov:8887/chan-6028_l/index.m3u8",
-      "token": "7ca2fda4bcb47405456be74bb48b24ec601cc8eabbca754601bdb54abcd64357"
+      "videoUrl": "https://cftse02.services.ncdot.gov:8887/chan-6028_l/index.m3u8"
     },
     {
       "id": 5901,
@@ -7614,8 +7591,7 @@
       "lon": -80.23652,
       "location": "CCTV09-I74-45E_OAKMONTRIDGE",
       "county": null,
-      "videoUrl": "https://cftse04.services.ncdot.gov:8887/chan-6029_l/index.m3u8",
-      "token": "91e824f401c84795becccf91075b918773c759061734842975d5d6ad8d12e8a4"
+      "videoUrl": "https://cftse04.services.ncdot.gov:8887/chan-6029_l/index.m3u8"
     },
     {
       "id": 5902,
@@ -7625,8 +7601,7 @@
       "lon": -80.21661,
       "location": "CCTV09-I74-46.5W_PHELPS",
       "county": null,
-      "videoUrl": "https://cftse05.services.ncdot.gov:8887/chan-6030_l/index.m3u8",
-      "token": "1b45fedd06bf950ff16c6c8d10856cf6e8fecbca8b76fbe2fe7467f8c22eb1df"
+      "videoUrl": "https://cftse05.services.ncdot.gov:8887/chan-6030_l/index.m3u8"
     },
     {
       "id": 5903,
@@ -7636,8 +7611,7 @@
       "lon": -80.22276,
       "location": "CCTV09-I74-46W_BAUXMTN",
       "county": null,
-      "videoUrl": "https://cftse06.services.ncdot.gov:8887/chan-6031_l/index.m3u8",
-      "token": "38051d128c4bbece41e29774721ca2234c96946a769fe5bb127839c3d2e06249"
+      "videoUrl": "https://cftse06.services.ncdot.gov:8887/chan-6031_l/index.m3u8"
     },
     {
       "id": 5904,
@@ -7657,8 +7631,7 @@
       "lon": -80.20375,
       "location": "CCTV09-I74-47.5E_DAVIS",
       "county": null,
-      "videoUrl": "https://cftse08.services.ncdot.gov:8887/chan-6033_l/index.m3u8",
-      "token": "ae6cf8b586fd890c97234f5be68cf21539ff31a6a04e64ed1a7f4005bdeb7376"
+      "videoUrl": "https://cftse08.services.ncdot.gov:8887/chan-6033_l/index.m3u8"
     },
     {
       "id": 5906,
@@ -7668,8 +7641,7 @@
       "lon": -80.2102,
       "location": "CCTV09-I74-47W",
       "county": null,
-      "videoUrl": "https://cftse01.services.ncdot.gov:8887/chan-6034_l/index.m3u8",
-      "token": "d0baf6bc515d98380051abfdecec6fcd35e9909b1820d46eb611088e2a6f4be7"
+      "videoUrl": "https://cftse01.services.ncdot.gov:8887/chan-6034_l/index.m3u8"
     },
     {
       "id": 5907,
@@ -7679,8 +7651,7 @@
       "lon": -80.19062,
       "location": "CCTV09-I74-48.5M_OLDWALKERTOWN",
       "county": null,
-      "videoUrl": "https://cftse03.services.ncdot.gov:8887/chan-6035_l/index.m3u8",
-      "token": "6946c3c2b7d063ea54429b9665fb0679b261c914bbbba919bba532efa8974647"
+      "videoUrl": "https://cftse03.services.ncdot.gov:8887/chan-6035_l/index.m3u8"
     },
     {
       "id": 5908,
@@ -7690,8 +7661,7 @@
       "lon": -80.16742,
       "location": "CCTV09-I74-49.5W_WILLISTON",
       "county": null,
-      "videoUrl": "https://cftse09.services.ncdot.gov:8887/chan-6036_l/index.m3u8",
-      "token": "242eb6bfb742998703cc4b84718a568619a87efd42cd5a48c48cef307d532f5c"
+      "videoUrl": "https://cftse09.services.ncdot.gov:8887/chan-6036_l/index.m3u8"
     },
     {
       "id": 5910,
@@ -7701,8 +7671,7 @@
       "lon": -80.15602,
       "location": "CCTV09-I74-50W_US158",
       "county": null,
-      "videoUrl": "https://cftse11.services.ncdot.gov:8887/chan-6038_l/index.m3u8",
-      "token": "600c1eec312ca48749022d9ec785f762cadc183925a64afcd16cffa5dd031bae"
+      "videoUrl": "https://cftse11.services.ncdot.gov:8887/chan-6038_l/index.m3u8"
     },
     {
       "id": 5911,
@@ -7712,8 +7681,7 @@
       "lon": -80.13694,
       "location": "CCTV09-I74-51W",
       "county": null,
-      "videoUrl": "https://cftse12.services.ncdot.gov:8887/chan-6039_l/index.m3u8",
-      "token": "d6fbca81ed4b8afc2c7a0a0eac04cbb0aa8e3c300a5d352545fe6c2cae9dc932"
+      "videoUrl": "https://cftse12.services.ncdot.gov:8887/chan-6039_l/index.m3u8"
     },
     {
       "id": 5912,
@@ -7723,8 +7691,7 @@
       "lon": -80.12977,
       "location": "CCTV09-I74-52W_MOUNTAIN",
       "county": null,
-      "videoUrl": "https://cftse02.services.ncdot.gov:8887/chan-6040_l/index.m3u8",
-      "token": "3424aef51d805760b56726c5b8d1c19e365bfe4dd092bdaa18b0cec343b976d5"
+      "videoUrl": "https://cftse02.services.ncdot.gov:8887/chan-6040_l/index.m3u8"
     },
     {
       "id": 5914,
@@ -8304,8 +8271,7 @@
       "lon": -78.56907,
       "location": "CCTV05-NC540-36.8_rampfromI-40E309",
       "county": null,
-      "videoUrl": "https://cfsse10.services.ncdot.gov:8887/chan-6147_l/index.m3u8",
-      "token": "b9649685f731970447599855de204c5c822ea3cc619a84424c985a96cc2c455c"
+      "videoUrl": "https://cfsse10.services.ncdot.gov:8887/chan-6147_l/index.m3u8"
     },
     {
       "id": 5982,
@@ -8315,8 +8281,7 @@
       "lon": -78.58466,
       "location": "CCTV05-NC540-37.8W",
       "county": null,
-      "videoUrl": "https://cfsse11.services.ncdot.gov:8887/chan-6148_l/index.m3u8",
-      "token": "b9d567be518d2b64bd1a3730dae388ee0b61724036444f7a229b6b35ed60f9df"
+      "videoUrl": "https://cfsse11.services.ncdot.gov:8887/chan-6148_l/index.m3u8"
     },
     {
       "id": 5983,
@@ -8326,8 +8291,7 @@
       "lon": -78.59201,
       "location": "CCTV05-NC540-38.2W",
       "county": null,
-      "videoUrl": "https://cfsse12.services.ncdot.gov:8887/chan-6149_l/index.m3u8",
-      "token": "bb07e6dd70c7cc8aa4713ff76979edabf13203cd2c3eb4a7ef710a7b9fc60af0"
+      "videoUrl": "https://cfsse12.services.ncdot.gov:8887/chan-6149_l/index.m3u8"
     },
     {
       "id": 5984,
@@ -8337,8 +8301,7 @@
       "lon": -78.60645,
       "location": "CCTV05-NC540-39E_Benson",
       "county": null,
-      "videoUrl": "https://cfsse13.services.ncdot.gov:8887/chan-6150_l/index.m3u8",
-      "token": "041c063df628fdfd69e365fc70bca20810f3964a22c42cd41ad0e7861a25eb38"
+      "videoUrl": "https://cfsse13.services.ncdot.gov:8887/chan-6150_l/index.m3u8"
     },
     {
       "id": 5985,
@@ -8348,8 +8311,7 @@
       "lon": -78.63202,
       "location": "CCTV05-NC540-40.7E",
       "county": null,
-      "videoUrl": "https://cfsse01.services.ncdot.gov:8887/chan-6151_l/index.m3u8",
-      "token": "26862d276dd422d22fa207264de3537d0bd42efb1239dcfe6c069e957b5c5c32"
+      "videoUrl": "https://cfsse01.services.ncdot.gov:8887/chan-6151_l/index.m3u8"
     },
     {
       "id": 5986,
@@ -8359,8 +8321,7 @@
       "lon": -78.6204,
       "location": "CCTV05-NC540-40E_NC50/Benson",
       "county": null,
-      "videoUrl": "https://cfsse02.services.ncdot.gov:8887/chan-6152_l/index.m3u8",
-      "token": "823b9da0eac9395d58c9af9b16f95e98e7f1dbd5db0ea7649ffe6b8d0f15e7fb"
+      "videoUrl": "https://cfsse02.services.ncdot.gov:8887/chan-6152_l/index.m3u8"
     },
     {
       "id": 5987,
@@ -8370,8 +8331,7 @@
       "lon": -78.64173,
       "location": "CCTV05-NC540-41.4W_Sauls",
       "county": null,
-      "videoUrl": "https://cfsse03.services.ncdot.gov:8887/chan-6153_l/index.m3u8",
-      "token": "7732b6117a5a0991cd86e23869b7fd36da7cc62ec85607bb04401b4c8d46117b"
+      "videoUrl": "https://cfsse03.services.ncdot.gov:8887/chan-6153_l/index.m3u8"
     },
     {
       "id": 5988,
@@ -8381,8 +8341,7 @@
       "lon": -78.65465,
       "location": "CCTV05-NC540-42.2E_HollandChurch",
       "county": null,
-      "videoUrl": "https://cfsse04.services.ncdot.gov:8887/chan-6154_l/index.m3u8",
-      "token": "2bc507be9c536913571bdce48e228a46ca277722966d37acbc653972bf592866"
+      "videoUrl": "https://cfsse04.services.ncdot.gov:8887/chan-6154_l/index.m3u8"
     },
     {
       "id": 5989,
@@ -8392,8 +8351,7 @@
       "lon": -78.66985,
       "location": "CCTV05-NC540-43.2E_OldStage",
       "county": null,
-      "videoUrl": "https://cfsse05.services.ncdot.gov:8887/chan-6155_l/index.m3u8",
-      "token": "eb8fc43c7c797b19f78dfe78a2cd12b42686432055b7d27b8635405758833036"
+      "videoUrl": "https://cfsse05.services.ncdot.gov:8887/chan-6155_l/index.m3u8"
     },
     {
       "id": 5990,
@@ -8403,8 +8361,7 @@
       "lon": -78.67821,
       "location": "CCTV05-NC540-43.8W",
       "county": null,
-      "videoUrl": "https://cfsse06.services.ncdot.gov:8887/chan-6156_l/index.m3u8",
-      "token": "7a6765b21c0dea3a43d25503d68a115302e751687a3edcf200d9928c37f891fc"
+      "videoUrl": "https://cfsse06.services.ncdot.gov:8887/chan-6156_l/index.m3u8"
     },
     {
       "id": 5991,
@@ -8414,8 +8371,7 @@
       "lon": -78.68845,
       "location": "CCTV05-NC540-44.2W_FannyBrown",
       "county": null,
-      "videoUrl": "https://cfsse07.services.ncdot.gov:8887/chan-6157_l/index.m3u8",
-      "token": "31498c6e54e6a553c5a5c9e9afc00bed213926ce288624738b45fc46ac0f4a13"
+      "videoUrl": "https://cfsse07.services.ncdot.gov:8887/chan-6157_l/index.m3u8"
     },
     {
       "id": 5992,
@@ -8425,8 +8381,7 @@
       "lon": -78.70504,
       "location": "CCTV05-NC540-45.2E_US401",
       "county": null,
-      "videoUrl": "https://cfsse08.services.ncdot.gov:8887/chan-6158_l/index.m3u8",
-      "token": "d18d7afe8a487fc7c5558c25a37f344efc5ac509b6506c09bb74cf5850aa6f1d"
+      "videoUrl": "https://cfsse08.services.ncdot.gov:8887/chan-6158_l/index.m3u8"
     },
     {
       "id": 5993,
@@ -8436,8 +8391,7 @@
       "lon": -78.71577,
       "location": "CCTV05-NC540-46.2E_LakeWheeler",
       "county": null,
-      "videoUrl": "https://cfsse09.services.ncdot.gov:8887/chan-6159_l/index.m3u8",
-      "token": "8071bacb097f7af9de44176e77afc3ce29009c601ee131b09b1d96248a9f8200"
+      "videoUrl": "https://cfsse09.services.ncdot.gov:8887/chan-6159_l/index.m3u8"
     },
     {
       "id": 5994,
@@ -8447,8 +8401,7 @@
       "lon": -78.72398,
       "location": "CCTV05-NC540-46.8W_JohnsonPond",
       "county": null,
-      "videoUrl": "https://cfsse10.services.ncdot.gov:8887/chan-6160_l/index.m3u8",
-      "token": "da9c8c83d925fa38f688cc2a05cd15ead8238114c2a9e5f289f0aa646332bed3"
+      "videoUrl": "https://cfsse10.services.ncdot.gov:8887/chan-6160_l/index.m3u8"
     },
     {
       "id": 5995,
@@ -8458,8 +8411,7 @@
       "lon": -78.73276,
       "location": "CCTV05-NC540-47.2E_DeerMeadow",
       "county": null,
-      "videoUrl": "https://cfsse11.services.ncdot.gov:8887/chan-6161_l/index.m3u8",
-      "token": "4bf64019f34e9b583ab4643d00d0c3c3e5d691c9b1fd62430b98a46f5f5bb89c"
+      "videoUrl": "https://cfsse11.services.ncdot.gov:8887/chan-6161_l/index.m3u8"
     },
     {
       "id": 5996,
@@ -8469,8 +8421,7 @@
       "lon": -78.754939,
       "location": "CCTV05-NC540-48.6W_WestLake",
       "county": null,
-      "videoUrl": "https://cfsse12.services.ncdot.gov:8887/chan-6162_l/index.m3u8",
-      "token": "07cc2b520d4817b71b2f71e733cd6d0b687c71bfd2f818d5e113740bd505bc72"
+      "videoUrl": "https://cfsse12.services.ncdot.gov:8887/chan-6162_l/index.m3u8"
     },
     {
       "id": 5997,
@@ -8480,8 +8431,7 @@
       "lon": -78.74414,
       "location": "CCTV05-NC540-48W_BellsLake",
       "county": null,
-      "videoUrl": "https://cfsse13.services.ncdot.gov:8887/chan-6163_l/index.m3u8",
-      "token": "80922a03d343c884f5d5a7913382d2a5c81a1ef9102efb94268430e060f446bd"
+      "videoUrl": "https://cfsse13.services.ncdot.gov:8887/chan-6163_l/index.m3u8"
     },
     {
       "id": 5998,
@@ -8491,8 +8441,7 @@
       "lon": -78.76696,
       "location": "CCTV05-NC540-49.2E",
       "county": null,
-      "videoUrl": "https://cfsse01.services.ncdot.gov:8887/chan-6164_l/index.m3u8",
-      "token": "887aceec78db17dcb62d9def8a39d70e49018ec93f26a50cd1b64d3a225bc884"
+      "videoUrl": "https://cfsse01.services.ncdot.gov:8887/chan-6164_l/index.m3u8"
     },
     {
       "id": 5999,
@@ -8502,8 +8451,7 @@
       "lon": -78.79346,
       "location": "CCTV05-NC540-50.6W_HollySprings",
       "county": null,
-      "videoUrl": "https://cfsse02.services.ncdot.gov:8887/chan-6165_l/index.m3u8",
-      "token": "5bb31cfe8b524c82aa8f13439ac9e3318ef604d4a684903eb2f86ef5fcbfca69"
+      "videoUrl": "https://cfsse02.services.ncdot.gov:8887/chan-6165_l/index.m3u8"
     },
     {
       "id": 6000,
@@ -8513,8 +8461,7 @@
       "lon": -78.77995,
       "location": "CCTV05-NC540-50E_PierceOlive",
       "county": null,
-      "videoUrl": "https://cfsse03.services.ncdot.gov:8887/chan-6166_l/index.m3u8",
-      "token": "47609ab62fa97c2fc93c41cb868d367590136511be16d20ea14d2587f07964dd"
+      "videoUrl": "https://cfsse03.services.ncdot.gov:8887/chan-6166_l/index.m3u8"
     },
     {
       "id": 6001,
@@ -8524,8 +8471,7 @@
       "lon": -78.82125,
       "location": "CCTV05-NC540-51.3W_SunsetLake",
       "county": null,
-      "videoUrl": "https://cfsse04.services.ncdot.gov:8887/chan-6167_l/index.m3u8",
-      "token": "394a2323f30fb2af4878a2b08d5f4d8da9340667c79dfafec6b997deafa87581"
+      "videoUrl": "https://cfsse04.services.ncdot.gov:8887/chan-6167_l/index.m3u8"
     },
     {
       "id": 6002,
@@ -8535,8 +8481,7 @@
       "lon": -78.8161,
       "location": "CCTV05-NC540-52.1W",
       "county": null,
-      "videoUrl": "https://cfsse05.services.ncdot.gov:8887/chan-6168_l/index.m3u8",
-      "token": "13b61b12f93fe168c13ebde3777fb1a06d8214504510f367e7e7754ab29315c9"
+      "videoUrl": "https://cfsse05.services.ncdot.gov:8887/chan-6168_l/index.m3u8"
     },
     {
       "id": 6003,
@@ -8546,8 +8491,7 @@
       "lon": -78.82125,
       "location": "CCTV05-NC540-52.6E_SunsetLake",
       "county": null,
-      "videoUrl": "https://cfsse06.services.ncdot.gov:8887/chan-6169_l/index.m3u8",
-      "token": "6a0341d8a7efc7a84f4dc904ffdfdf32dccecaea1e2ae16aa91ba59304655e09"
+      "videoUrl": "https://cfsse06.services.ncdot.gov:8887/chan-6169_l/index.m3u8"
     },
     {
       "id": 6004,
@@ -8557,8 +8501,7 @@
       "lon": -78.82736,
       "location": "CCTV05-NC540-53W",
       "county": null,
-      "videoUrl": "https://cfsse07.services.ncdot.gov:8887/chan-6170_l/index.m3u8",
-      "token": "e28719ef1b11efa4fbfb43ec7b1031efcbfbec237c39d3371448ab73bd43e5ea"
+      "videoUrl": "https://cfsse07.services.ncdot.gov:8887/chan-6170_l/index.m3u8"
     },
     {
       "id": 6005,
@@ -8568,8 +8511,7 @@
       "lon": -78.56597,
       "location": "CCTV05-NC540Toll-37_rampfromToll540E36",
       "county": null,
-      "videoUrl": "https://cfsse08.services.ncdot.gov:8887/chan-6171_l/index.m3u8",
-      "token": "c47fe3dbd0f88f5c4d7ab82b1c692ef20c06ba70ab9aaa75bb29af97db22f782"
+      "videoUrl": "https://cfsse08.services.ncdot.gov:8887/chan-6171_l/index.m3u8"
     },
     {
       "id": 6006,
@@ -8589,8 +8531,7 @@
       "lon": -78.47473,
       "location": "CCTV05-US64BUS_FIRST",
       "county": null,
-      "videoUrl": "https://cfsse11.services.ncdot.gov:8887/chan-6187_l/index.m3u8",
-      "token": "66e196f3eb82421cfdd69a9793356de7431fbcf08f2cf1da3eb8fde0b0b929de"
+      "videoUrl": "https://cfsse11.services.ncdot.gov:8887/chan-6187_l/index.m3u8"
     },
     {
       "id": 6012,
@@ -8600,8 +8541,7 @@
       "lon": -78.49523,
       "location": "CCTV05-US64BUS_PARKSIDE",
       "county": null,
-      "videoUrl": "https://cfsse01.services.ncdot.gov:8887/chan-6188_l/index.m3u8",
-      "token": "e792b4bad58455c1e5223f5e3db162be311f9c6b3d0ea40a5b20adda834f929d"
+      "videoUrl": "https://cfsse01.services.ncdot.gov:8887/chan-6188_l/index.m3u8"
     },
     {
       "id": 6014,
@@ -8611,8 +8551,7 @@
       "lon": -78.52062,
       "location": "CCTV05-US64BUS_HODGE",
       "county": null,
-      "videoUrl": "https://cfsse13.services.ncdot.gov:8887/chan-6190_l/index.m3u8",
-      "token": "08b62d8a74f9fd385c2ad5fe583815f5e71a5d1689f6f4f8a07d79a89af2b874"
+      "videoUrl": "https://cfsse13.services.ncdot.gov:8887/chan-6190_l/index.m3u8"
     },
     {
       "id": 6015,
@@ -8622,8 +8561,7 @@
       "lon": -79.30751,
       "location": "CCTV06-I95-1S_US501",
       "county": null,
-      "videoUrl": "https://cfese04.services.ncdot.gov:8887/chan-6191_l/index.m3u8",
-      "token": "9675c8dded86e44f89f773294d12eb8fea953344287f488776617545b199d33e"
+      "videoUrl": "https://cfese04.services.ncdot.gov:8887/chan-6191_l/index.m3u8"
     },
     {
       "id": 6016,
@@ -8633,8 +8571,7 @@
       "lon": -79.27679,
       "location": "CCTV06-I95-2S_NC130",
       "county": null,
-      "videoUrl": "https://cfese05.services.ncdot.gov:8887/chan-6192_l/index.m3u8",
-      "token": "3666176762ac85d38d80b5939d90efab1255523b819c1aaa176842a02eb76a31"
+      "videoUrl": "https://cfese05.services.ncdot.gov:8887/chan-6192_l/index.m3u8"
     },
     {
       "id": 6017,
@@ -8654,8 +8591,7 @@
       "lon": -79.19928,
       "location": "CCTV06-I95-7S_RAYNHAM",
       "county": null,
-      "videoUrl": "https://cfese02.services.ncdot.gov:8887/chan-6196_l/index.m3u8",
-      "token": "df4921119cd9ac7a33a2759479834215a072cae4b604c8f5c60b3f9b96000d4e"
+      "videoUrl": "https://cfese02.services.ncdot.gov:8887/chan-6196_l/index.m3u8"
     },
     {
       "id": 6019,
@@ -8665,8 +8601,7 @@
       "lon": -79.151805,
       "location": "CCTV06-I95-10S_US301",
       "county": null,
-      "videoUrl": "https://cfese03.services.ncdot.gov:8887/chan-6197_l/index.m3u8",
-      "token": "9ff8a5b7f2feccb047237ee99eb6753412b0754c4a8c333528aa728d8ae857de"
+      "videoUrl": "https://cfese03.services.ncdot.gov:8887/chan-6197_l/index.m3u8"
     },
     {
       "id": 6021,
@@ -8676,8 +8611,7 @@
       "lon": -78.54017,
       "location": "CCTV04-I95-79S_NC50",
       "county": null,
-      "videoUrl": "https://cfese04.services.ncdot.gov:8887/chan-6225_l/index.m3u8",
-      "token": "2acb521b568dc0a0eed31241bfc3d3b20e38426340f1b1769466efd6157a05ff"
+      "videoUrl": "https://cfese04.services.ncdot.gov:8887/chan-6225_l/index.m3u8"
     },
     {
       "id": 6022,
@@ -8737,8 +8671,7 @@
       "lon": -78.82025,
       "location": "CCTV06-I95-49N_NC210",
       "county": null,
-      "videoUrl": "https://cfese04.services.ncdot.gov:8887/chan-6231_l/index.m3u8",
-      "token": "baeeba778b81b2dadfd505a80cdbb16f52dffc4e41b6ed029dfd52855f2539bb"
+      "videoUrl": "https://cfese04.services.ncdot.gov:8887/chan-6231_l/index.m3u8"
     },
     {
       "id": 6028,
@@ -8778,8 +8711,7 @@
       "lon": -77.88251,
       "location": "CCTV04-I95-137.5S_SUNSET",
       "county": null,
-      "videoUrl": "https://cfese03.services.ncdot.gov:8887/chan-6253_l/index.m3u8",
-      "token": "b34aef8008432dc535d2795ed5aa8108c6b66fc8a368d5b94611fa4ccf30ad0a"
+      "videoUrl": "https://cfese03.services.ncdot.gov:8887/chan-6253_l/index.m3u8"
     },
     {
       "id": 6033,
@@ -8789,8 +8721,7 @@
       "lon": -79.1125,
       "location": "CCTV06-I95-13S_I74",
       "county": null,
-      "videoUrl": "https://cfese06.services.ncdot.gov:8887/chan-6258_l/index.m3u8",
-      "token": "dfeeb9c1ab1ce655d66bb2b69514d936993cb3d184d0d41cf378c938efd24b83"
+      "videoUrl": "https://cfese06.services.ncdot.gov:8887/chan-6258_l/index.m3u8"
     },
     {
       "id": 6034,
@@ -8800,8 +8731,7 @@
       "lon": -78.95752,
       "location": "CCTV06-I95-38N_I295",
       "county": null,
-      "videoUrl": "https://cfese03.services.ncdot.gov:8887/chan-6261_l/index.m3u8",
-      "token": "f034392a6a517d6e535b93ec226c38525c5b1e385de000a2c340fe2da15f5188"
+      "videoUrl": "https://cfese03.services.ncdot.gov:8887/chan-6261_l/index.m3u8"
     },
     {
       "id": 6035,
@@ -8811,8 +8741,7 @@
       "lon": -78.95652,
       "location": "CCTV06-I95-38S",
       "county": null,
-      "videoUrl": "https://cfese06.services.ncdot.gov:8887/chan-6262_l/index.m3u8",
-      "token": "6f938bf7f71122fa2a26d02f57904dc2821dfbc7dea6964665d774c0fb044ebf"
+      "videoUrl": "https://cfese06.services.ncdot.gov:8887/chan-6262_l/index.m3u8"
     },
     {
       "id": 6036,
@@ -8822,8 +8751,7 @@
       "lon": -78.88931,
       "location": "CCTV06-I95-44M_CLAUDELEE",
       "county": null,
-      "videoUrl": "https://cfese04.services.ncdot.gov:8887/chan-6263_l/index.m3u8",
-      "token": "223700f17465403a18e16b62ac70a28cb595260065f28dcffccab80ba2fdc2f6"
+      "videoUrl": "https://cfese04.services.ncdot.gov:8887/chan-6263_l/index.m3u8"
     },
     {
       "id": 6037,
@@ -8833,8 +8761,7 @@
       "lon": -78.75306,
       "location": "CCTV06-I95-58N_NC295",
       "county": null,
-      "videoUrl": "https://cfese04.services.ncdot.gov:8887/chan-6264_l/index.m3u8",
-      "token": "3e6e529ec4bef25ad67b02d64a4fc8779cf81f49add598d86fc16ee261e35e16"
+      "videoUrl": "https://cfese04.services.ncdot.gov:8887/chan-6264_l/index.m3u8"
     },
     {
       "id": 6041,
@@ -8844,8 +8771,7 @@
       "lon": -78.63637,
       "location": "CCTV06-I95-68N",
       "county": null,
-      "videoUrl": "https://cfese04.services.ncdot.gov:8887/chan-6269_l/index.m3u8",
-      "token": "a81fe5872a098c144b3d5eb8cca82cbeb4d5eb078202b62134a11d84bd197a07"
+      "videoUrl": "https://cfese04.services.ncdot.gov:8887/chan-6269_l/index.m3u8"
     },
     {
       "id": 6042,
@@ -8995,8 +8921,7 @@
       "lon": -78.66964,
       "location": "CCTV06-I95-65S",
       "county": null,
-      "videoUrl": "https://cfese01.services.ncdot.gov:8887/chan-6393_l/index.m3u8",
-      "token": "9ce95a2cfb2cdec6b6de2c677fdbc371277b141934b5c197ea7f754454a8967e"
+      "videoUrl": "https://cfese01.services.ncdot.gov:8887/chan-6393_l/index.m3u8"
     },
     {
       "id": 6067,
@@ -9006,8 +8931,7 @@
       "lon": -78.68379,
       "location": "CCTV06-I95-64S",
       "county": null,
-      "videoUrl": "https://cfsse06.services.ncdot.gov:8887/chan-6392_l/index.m3u8",
-      "token": "e5ff2867f8318af861fc355fba7cd3acaa6b36af1a19fde87fe1f9e87ed57d4c"
+      "videoUrl": "https://cfsse06.services.ncdot.gov:8887/chan-6392_l/index.m3u8"
     },
     {
       "id": 6068,
@@ -9037,8 +8961,7 @@
       "lon": -78.7906,
       "location": "CCTV06-I95BUS-Ramp_I95 NB",
       "county": null,
-      "videoUrl": "https://cfese02.services.ncdot.gov:8887/chan-6396_l/index.m3u8",
-      "token": "32e2628a938f134ddfb7f1505101dba8627cecfe7d2498d5b4aa11cd9d66c6e8"
+      "videoUrl": "https://cfese02.services.ncdot.gov:8887/chan-6396_l/index.m3u8"
     },
     {
       "id": 6072,
@@ -9088,8 +9011,7 @@
       "lon": -80.33522,
       "location": "CCTV09-I74-38E",
       "county": null,
-      "videoUrl": "https://cftse10.services.ncdot.gov:8887/chan-6438_l/index.m3u8",
-      "token": "dc4f08790c543ef2202462ba5159a2189b4c49af1a49d80104ab35332ad6df9e"
+      "videoUrl": "https://cftse10.services.ncdot.gov:8887/chan-6438_l/index.m3u8"
     },
     {
       "id": 6081,
@@ -9109,8 +9031,7 @@
       "lon": -75.77922,
       "location": "CCTV01-NC12-73N_HATTFRY_S",
       "county": null,
-      "videoUrl": "https://cfese03.services.ncdot.gov:8887/chan-6240_h/index.m3u8",
-      "token": "ea226ebf44424c46b0cf2e18bad0417908a8a1d6ff692280ebdc84497547e570"
+      "videoUrl": "https://cfese03.services.ncdot.gov:8887/chan-6240_h/index.m3u8"
     },
     {
       "id": 6083,
@@ -9120,8 +9041,7 @@
       "lon": -75.70213,
       "location": "CCTV01-NC12-72.5N_HATTFRY_N",
       "county": null,
-      "videoUrl": "https://cfese02.services.ncdot.gov:8887/chan-6241_h/index.m3u8",
-      "token": "f287aa41612535f820541accf472658b0d124eb1f1514528992dfb477cde46fe"
+      "videoUrl": "https://cfese02.services.ncdot.gov:8887/chan-6241_h/index.m3u8"
     },
     {
       "id": 6084,
@@ -9131,8 +9051,7 @@
       "lon": -75.77971,
       "location": "CCTV01-OCRACOKE-FERRY",
       "county": null,
-      "videoUrl": "https://cfsse08.services.ncdot.gov:8887/chan-6248_h/index.m3u8",
-      "token": "6a02330e13968cf68b8778f220216150bdb9dd95523ebc0217cd418e3abf4df9"
+      "videoUrl": "https://cfsse08.services.ncdot.gov:8887/chan-6248_h/index.m3u8"
     },
     {
       "id": 6086,
@@ -9142,7 +9061,8 @@
       "lon": -76.81124,
       "location": "CCTV01-CHERRY-BRANCH-FERRY",
       "county": null,
-      "videoUrl": "https://cfese05.services.ncdot.gov:8887/chan-6256_h/index.m3u8"
+      "videoUrl": "https://cfese05.services.ncdot.gov:8887/chan-6256_h/index.m3u8",
+      "token": "24a845f26fc0dc3362629d08d9374d0841715c5281ed189a6109e7fce54903fd"
     },
     {
       "id": 6088,
@@ -9182,7 +9102,8 @@
       "lon": -82.55558,
       "location": "PCCTVSW-010_I26-2W",
       "county": null,
-      "videoUrl": "https://cfsse05.services.ncdot.gov:8887/chan-6314_l/index.m3u8"
+      "videoUrl": "https://cfsse05.services.ncdot.gov:8887/chan-6314_l/index.m3u8",
+      "token": "4fb5121045ef01d9e405c1085040da2e0000198583a11dc6b784808e954b53f7"
     },
     {
       "id": 6094,
@@ -9222,7 +9143,8 @@
       "lon": -82.48254,
       "location": "CCTV14-I26-46.2E",
       "county": null,
-      "videoUrl": "https://cfase03.services.ncdot.gov:8887/chan-6279_l/index.m3u8"
+      "videoUrl": "https://cfase03.services.ncdot.gov:8887/chan-6279_l/index.m3u8",
+      "token": "2e0e35c6bfcc5466fe5c08c8ba63d94599e5a0343ba0440f6b8ed362a1544f7f"
     },
     {
       "id": 6098,
@@ -9262,7 +9184,8 @@
       "lon": -82.4918,
       "location": "CCTV14-I26-45.2E",
       "county": null,
-      "videoUrl": "https://cfsse13.services.ncdot.gov:8887/chan-5441_l/index.m3u8"
+      "videoUrl": "https://cfsse13.services.ncdot.gov:8887/chan-5441_l/index.m3u8",
+      "token": "3562ba4945814a287831c5e9d724a93346eecf227b1ee282e38272856920819c"
     },
     {
       "id": 6102,
@@ -9272,7 +9195,8 @@
       "lon": -82.42006,
       "location": "CCTV14-I26-51.5W_TRACYGROVE",
       "county": null,
-      "videoUrl": "https://cfase01.services.ncdot.gov:8887/chan-6275_l/index.m3u8"
+      "videoUrl": "https://cfase01.services.ncdot.gov:8887/chan-6275_l/index.m3u8",
+      "token": "1a0a76c85526669bcf997c29bdad9016244117d6107ab2f1def5b1ed008f7100"
     },
     {
       "id": 6103,
@@ -9292,7 +9216,8 @@
       "lon": -82.52102,
       "location": "PCCTV13-I40-51S",
       "county": null,
-      "videoUrl": "https://cfsse05.services.ncdot.gov:8887/chan-6318_l/index.m3u8"
+      "videoUrl": "https://cfsse05.services.ncdot.gov:8887/chan-6318_l/index.m3u8",
+      "token": "edfa486888b00ade8d6a7e965884e9d64cddaee619ec837d3bfe6ef8beb46815"
     },
     {
       "id": 6105,
@@ -9332,8 +9257,7 @@
       "lon": -75.53468,
       "location": "CCTV01-NC12-OREGON-INLET-BR-2",
       "county": null,
-      "videoUrl": "https://cfese02.services.ncdot.gov:8887/chan-6306_l/index.m3u8",
-      "token": "a7ea3e5c98eb6e0f0ee4fe710957f6aba16b13fe6ad67418ea841d38e5bc8f24"
+      "videoUrl": "https://cfese02.services.ncdot.gov:8887/chan-6306_l/index.m3u8"
     },
     {
       "id": 6110,
@@ -9423,7 +9347,8 @@
       "lon": -82.45846,
       "location": "CCTV14-I26-48.2E",
       "county": null,
-      "videoUrl": "https://cfase05.services.ncdot.gov:8887/chan-6446_l/index.m3u8"
+      "videoUrl": "https://cfase05.services.ncdot.gov:8887/chan-6446_l/index.m3u8",
+      "token": "3360b2f330416daf6cd62b0d89d1dce2959f752a11ac7c3c73facd0ee172e648"
     },
     {
       "id": 6120,
@@ -9433,7 +9358,8 @@
       "lon": -82.56805,
       "location": "CCTV13-I26-36.2M",
       "county": null,
-      "videoUrl": "https://cfase06.services.ncdot.gov:8887/chan-6447_l/index.m3u8"
+      "videoUrl": "https://cfase06.services.ncdot.gov:8887/chan-6447_l/index.m3u8",
+      "token": "ff9bda7e28d40560cf5dab62ae94aa58c1972e659d8286f2e1ac24dc91391e17"
     },
     {
       "id": 6122,
@@ -9713,7 +9639,8 @@
       "lon": -82.75325,
       "location": "PCCTV13-I40-37E",
       "county": null,
-      "videoUrl": "https://cfase06.services.ncdot.gov:8887/chan-5377_l/index.m3u8"
+      "videoUrl": "https://cfase06.services.ncdot.gov:8887/chan-5377_l/index.m3u8",
+      "token": "5b1dde788b495cc0ed09143b9ccb8eab845023860b047f482d7e67cd58d34cef"
     },
     {
       "id": 6157,
@@ -9823,7 +9750,8 @@
       "lon": -82.57288,
       "location": "CCTV13-I26-35.6N",
       "county": null,
-      "videoUrl": "https://cfase05.services.ncdot.gov:8887/chan-6880_l/index.m3u8"
+      "videoUrl": "https://cfase05.services.ncdot.gov:8887/chan-6880_l/index.m3u8",
+      "token": "db625221fe9bf9ad74e015900db7ff85c571edcd6bac675a4de447901c986cbd"
     },
     {
       "id": 6190,
@@ -9843,7 +9771,8 @@
       "lon": -82.56395,
       "location": "CCTV13-I26-36.5N",
       "county": null,
-      "videoUrl": "https://cfase01.services.ncdot.gov:8887/chan-6881_l/index.m3u8"
+      "videoUrl": "https://cfase01.services.ncdot.gov:8887/chan-6881_l/index.m3u8",
+      "token": "ac99b63eb9a5457f6769aa01518190b95d70a6e15df5a5c754861e5993f41625"
     },
     {
       "id": 6192,
@@ -9873,8 +9802,7 @@
       "lon": -78.6038,
       "location": "PCCTVSW-051_I95-72S",
       "county": null,
-      "videoUrl": "https://cfese03.services.ncdot.gov:8887/chan-6400_l/index.m3u8",
-      "token": "b07de8bf0a432441b62d64679e4dbdf3f6e5b56076d13034da176d86b83cbce4"
+      "videoUrl": "https://cfese03.services.ncdot.gov:8887/chan-6400_l/index.m3u8"
     },
     {
       "id": 6195,
@@ -9884,8 +9812,7 @@
       "lon": -78.586,
       "location": "PCCTVSW-056_I95-74N",
       "county": null,
-      "videoUrl": "https://cfese04.services.ncdot.gov:8887/chan-6401_l/index.m3u8",
-      "token": "af2ad1ee811a4664e8257994f011548396aa5490fd61aac51bdca35d4c067571"
+      "videoUrl": "https://cfese04.services.ncdot.gov:8887/chan-6401_l/index.m3u8"
     },
     {
       "id": 6196,
@@ -9895,8 +9822,7 @@
       "lon": -78.55849,
       "location": "PCCTVSW-039_I95-77S",
       "county": null,
-      "videoUrl": "https://cfese02.services.ncdot.gov:8887/chan-6399_l/index.m3u8",
-      "token": "2536da397332f23e0d7cf562e9362a12b31fdcbd6389a810ba37d701576f0302"
+      "videoUrl": "https://cfese02.services.ncdot.gov:8887/chan-6399_l/index.m3u8"
     },
     {
       "id": 6197,
@@ -9906,8 +9832,7 @@
       "lon": -75.78678,
       "location": "PCCTVSW-032",
       "county": null,
-      "videoUrl": "https://cfese01.services.ncdot.gov:8887/chan-6398_l/index.m3u8",
-      "token": "960a1025ec008f995266ee21ca4a54aea380d29744dab8a4da9bd1ec5b7a16eb"
+      "videoUrl": "https://cfese01.services.ncdot.gov:8887/chan-6398_l/index.m3u8"
     },
     {
       "id": 6198,
@@ -9937,8 +9862,7 @@
       "lon": -78.71675,
       "location": "CCTV06-I95-61S_WADESTEDMAN",
       "county": null,
-      "videoUrl": "https://cfese02.services.ncdot.gov:8887/chan-5784_l/index.m3u8",
-      "token": "e63267393e39d9e89f52013a61da773d524ddcfdc38d9550e3965527b62d0fb4"
+      "videoUrl": "https://cfese02.services.ncdot.gov:8887/chan-5784_l/index.m3u8"
     },
     {
       "id": 6218,
@@ -10048,7 +9972,8 @@
       "lon": -82.3764,
       "location": "CCTV14-I26-55.7W",
       "county": null,
-      "videoUrl": "https://cfsse10.services.ncdot.gov:8887/chan-6308_l/index.m3u8"
+      "videoUrl": "https://cfsse10.services.ncdot.gov:8887/chan-6308_l/index.m3u8",
+      "token": "d278662155848fbc44e1a6dd814ef9387ddb04cde545774d44b2fc8615a21d2a"
     },
     {
       "id": 6233,
