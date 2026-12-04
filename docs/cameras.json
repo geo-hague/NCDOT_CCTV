@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T07:38:50.774Z",
-  "count": 929,
+  "updated": "2026-12-04T15:33:42.860Z",
+  "count": 980,
   "cameras": [
     {
       "id": 4020,
@@ -905,6 +905,16 @@
       "videoUrl": "https://cfmse05.services.ncdot.gov:8887/chan-5237_l/index.m3u8"
     },
     {
+      "id": 4123,
+      "roadway": "I-485",
+      "direction": "Inner",
+      "lat": 35.36847,
+      "lon": -80.77992,
+      "location": "CCTV10-I485-26.6I_PROSPERITY",
+      "county": null,
+      "videoUrl": "https://cfmse07.services.ncdot.gov:8887/chan-5239_l/index.m3u8"
+    },
+    {
       "id": 4125,
       "roadway": "I-485",
       "direction": "Outer",
@@ -1586,6 +1596,16 @@
       "location": "CCTV13-I240-1W_NC191",
       "county": null,
       "videoUrl": "https://cfase06.services.ncdot.gov:8887/chan-5401_l/index.m3u8"
+    },
+    {
+      "id": 4220,
+      "roadway": "Other",
+      "direction": "Southbound",
+      "lat": 35.54531,
+      "lon": -82.65893,
+      "location": "CCTV13-SMOKEYPARK_SANDHILL",
+      "county": null,
+      "videoUrl": "https://cfase06.services.ncdot.gov:8887/chan-5407_l/index.m3u8"
     },
     {
       "id": 4221,
@@ -3504,6 +3524,16 @@
       "videoUrl": "https://cfese05.services.ncdot.gov:8887/chan-5457_l/index.m3u8"
     },
     {
+      "id": 5381,
+      "roadway": "US-70",
+      "direction": "Both Directions",
+      "lat": 35.12698,
+      "lon": -77.13387,
+      "location": "CCTV02-US70-411M_NC43",
+      "county": null,
+      "videoUrl": "https://cfese06.services.ncdot.gov:8887/chan-5458_l/index.m3u8"
+    },
+    {
       "id": 5382,
       "roadway": "US-70",
       "direction": "Both Directions",
@@ -3852,16 +3882,6 @@
       "location": "CCTV04-I95-141M_NC43",
       "county": null,
       "videoUrl": "https://cfese02.services.ncdot.gov:8887/chan-5505_l/index.m3u8"
-    },
-    {
-      "id": 5429,
-      "roadway": "I-95",
-      "direction": "Northbound",
-      "lat": 36.06359,
-      "lon": -77.82237,
-      "location": "CCTV04-I95-145N_NC48",
-      "county": null,
-      "videoUrl": "https://cfese06.services.ncdot.gov:8887/chan-5506_l/index.m3u8"
     },
     {
       "id": 5430,
@@ -4254,6 +4274,16 @@
       "videoUrl": "https://cfese05.services.ncdot.gov:8887/chan-5554_l/index.m3u8"
     },
     {
+      "id": 5478,
+      "roadway": "US-70 BYP",
+      "direction": "Westbound",
+      "lat": 35.30412,
+      "lon": -77.81847,
+      "location": "CCTV04-US70BYP-370W_US70",
+      "county": null,
+      "videoUrl": "https://cfese03.services.ncdot.gov:8887/chan-5555_l/index.m3u8"
+    },
+    {
       "id": 5479,
       "roadway": "I-85",
       "direction": "Southbound",
@@ -4414,6 +4444,56 @@
       "videoUrl": "https://cfsse10.services.ncdot.gov:8887/chan-5571_l/index.m3u8"
     },
     {
+      "id": 5495,
+      "roadway": "I-87",
+      "direction": "Southbound",
+      "lat": 35.78287,
+      "lon": -78.44161,
+      "location": "CCTV05-I87-11S_WENDELLFALLS",
+      "county": null,
+      "videoUrl": "https://cfsse11.services.ncdot.gov:8887/chan-5572_l/index.m3u8"
+    },
+    {
+      "id": 5496,
+      "roadway": "I-87",
+      "direction": "Southbound",
+      "lat": 35.8002,
+      "lon": -78.43135,
+      "location": "CCTV05-I87-12.5S",
+      "county": null,
+      "videoUrl": "https://cfsse12.services.ncdot.gov:8887/chan-5573_l/index.m3u8"
+    },
+    {
+      "id": 5498,
+      "roadway": "I-87",
+      "direction": "Northbound",
+      "lat": 35.77733,
+      "lon": -78.56044,
+      "location": "CCTV05-I87-4N_NEWHOPE",
+      "county": null,
+      "videoUrl": "https://cfsse01.services.ncdot.gov:8887/chan-5575_l/index.m3u8"
+    },
+    {
+      "id": 5499,
+      "roadway": "I-87",
+      "direction": "Southbound",
+      "lat": 35.77263,
+      "lon": -78.53481,
+      "location": "CCTV05-I87-5S",
+      "county": null,
+      "videoUrl": "https://cfsse02.services.ncdot.gov:8887/chan-5576_l/index.m3u8"
+    },
+    {
+      "id": 5500,
+      "roadway": "I-87",
+      "direction": "Northbound",
+      "lat": 35.76817,
+      "lon": -78.52165,
+      "location": "CCTV05-I87-6N_HODGE",
+      "county": null,
+      "videoUrl": "https://cfsse03.services.ncdot.gov:8887/chan-5577_l/index.m3u8"
+    },
+    {
       "id": 5501,
       "roadway": "I-40",
       "direction": "Eastbound",
@@ -4422,6 +4502,26 @@
       "location": "CCTV05-I40-273E_NC54",
       "county": null,
       "videoUrl": "https://cfsse04.services.ncdot.gov:8887/chan-5578_l/index.m3u8"
+    },
+    {
+      "id": 5502,
+      "roadway": "I-87",
+      "direction": "Southbound",
+      "lat": 35.76748,
+      "lon": -78.48766,
+      "location": "CCTV05-I87-8S_BETHLEHEM",
+      "county": null,
+      "videoUrl": "https://cfsse05.services.ncdot.gov:8887/chan-5579_l/index.m3u8"
+    },
+    {
+      "id": 5503,
+      "roadway": "I-87",
+      "direction": "Northbound",
+      "lat": 35.76727,
+      "lon": -78.4655,
+      "location": "CCTV05-I87-9N_SMITHFIELD",
+      "county": null,
+      "videoUrl": "https://cfsse06.services.ncdot.gov:8887/chan-5580_l/index.m3u8"
     },
     {
       "id": 5504,
@@ -4783,6 +4883,16 @@
       "token": "272661319dbd448ab31563d69216c13b47f6da7509c4471bb351bcbc5467751c"
     },
     {
+      "id": 5540,
+      "roadway": "NC-55",
+      "direction": "Southbound",
+      "lat": 35.71505,
+      "lon": -78.84038,
+      "location": "CCTV05-NC55S-US1",
+      "county": null,
+      "videoUrl": "https://cfsse04.services.ncdot.gov:8887/chan-5617_l/index.m3u8"
+    },
+    {
       "id": 5541,
       "roadway": "NC-885",
       "direction": "Southbound",
@@ -4824,6 +4934,16 @@
       "videoUrl": "https://cfsse10.services.ncdot.gov:8887/chan-5623_l/index.m3u8"
     },
     {
+      "id": 5547,
+      "roadway": "US-1",
+      "direction": "Southbound",
+      "lat": 35.76284,
+      "lon": -78.74437,
+      "location": "CCTV05-US1-101S_WALNUT",
+      "county": null,
+      "videoUrl": "https://cfsse09.services.ncdot.gov:8887/chan-5624_l/index.m3u8"
+    },
+    {
       "id": 5548,
       "roadway": "US-1",
       "direction": "Southbound",
@@ -4832,6 +4952,46 @@
       "location": "CCTV05-US1-155S_US158",
       "county": null,
       "videoUrl": "https://cfsse11.services.ncdot.gov:8887/chan-5625_l/index.m3u8"
+    },
+    {
+      "id": 5549,
+      "roadway": "US-1",
+      "direction": "Southbound",
+      "lat": 35.68329,
+      "lon": -78.90007,
+      "location": "CCTV05-US1-91S_FRIENDSHIP",
+      "county": null,
+      "videoUrl": "https://cfsse12.services.ncdot.gov:8887/chan-5626_l/index.m3u8"
+    },
+    {
+      "id": 5550,
+      "roadway": "US-1",
+      "direction": "Southbound",
+      "lat": 35.69329,
+      "lon": -78.88073,
+      "location": "CCTV05-US1-92.5S",
+      "county": null,
+      "videoUrl": "https://cfsse13.services.ncdot.gov:8887/chan-5627_l/index.m3u8"
+    },
+    {
+      "id": 5551,
+      "roadway": "US-1",
+      "direction": "Northbound",
+      "lat": 35.7033,
+      "lon": -78.85918,
+      "location": "CCTV05-US1-94N_VERIDEA",
+      "county": null,
+      "videoUrl": "https://cfsse01.services.ncdot.gov:8887/chan-5628_l/index.m3u8"
+    },
+    {
+      "id": 5552,
+      "roadway": "US-1",
+      "direction": "Northbound",
+      "lat": 35.71421,
+      "lon": -78.84002,
+      "location": "CCTV05-US1-95N_NC55",
+      "county": null,
+      "videoUrl": "https://cfsse02.services.ncdot.gov:8887/chan-5629_l/index.m3u8"
     },
     {
       "id": 5553,
@@ -4844,6 +5004,96 @@
       "videoUrl": "https://cfsse03.services.ncdot.gov:8887/chan-5630_l/index.m3u8"
     },
     {
+      "id": 5554,
+      "roadway": "US-1",
+      "direction": "Southbound",
+      "lat": 35.72383,
+      "lon": -78.82328,
+      "location": "CCTV05-US1-96S_TEN-TEN",
+      "county": null,
+      "videoUrl": "https://cfsse04.services.ncdot.gov:8887/chan-5631_l/index.m3u8"
+    },
+    {
+      "id": 5555,
+      "roadway": "US-1",
+      "direction": "Northbound",
+      "lat": 35.73057,
+      "lon": -78.80499,
+      "location": "CCTV05-US1-97N",
+      "county": null,
+      "videoUrl": "https://cfsse05.services.ncdot.gov:8887/chan-5632_l/index.m3u8"
+    },
+    {
+      "id": 5556,
+      "roadway": "US-1",
+      "direction": "Southbound",
+      "lat": 35.7489,
+      "lon": -78.77204,
+      "location": "CCTV05-US1-99S_CARY",
+      "county": null,
+      "videoUrl": "https://cfsse07.services.ncdot.gov:8887/chan-5634_l/index.m3u8"
+    },
+    {
+      "id": 5557,
+      "roadway": "US-64",
+      "direction": "Southbound",
+      "lat": 35.81684,
+      "lon": -78.39973,
+      "location": "CCTV05-US64-431W_EDGEMONT",
+      "county": null,
+      "videoUrl": "https://cfsse08.services.ncdot.gov:8887/chan-5635_l/index.m3u8"
+    },
+    {
+      "id": 5558,
+      "roadway": "US-65",
+      "direction": "Southbound",
+      "lat": 35.82491,
+      "lon": -78.37449,
+      "location": "CCTV05-US64-432W_LIZARDLICK",
+      "county": null,
+      "videoUrl": "https://cfsse10.services.ncdot.gov:8887/chan-5636_l/index.m3u8"
+    },
+    {
+      "id": 5559,
+      "roadway": "US-66",
+      "direction": "Southbound",
+      "lat": 35.83521,
+      "lon": -78.34409,
+      "location": "CCTV05-US64-434W",
+      "county": null,
+      "videoUrl": "https://cfsse09.services.ncdot.gov:8887/chan-5637_l/index.m3u8"
+    },
+    {
+      "id": 5560,
+      "roadway": "US-67",
+      "direction": "Southbound",
+      "lat": 35.83452,
+      "lon": -78.32145,
+      "location": "CCTV05-US64-435W_NC96",
+      "county": null,
+      "videoUrl": "https://cfsse11.services.ncdot.gov:8887/chan-5638_l/index.m3u8"
+    },
+    {
+      "id": 5561,
+      "roadway": "US-68",
+      "direction": "Eastbound",
+      "lat": 35.83382,
+      "lon": -78.31377,
+      "location": "CCTV05-US64-436E_SHEPARD",
+      "county": null,
+      "videoUrl": "https://cfsse12.services.ncdot.gov:8887/chan-5639_l/index.m3u8"
+    },
+    {
+      "id": 5562,
+      "roadway": "US-69",
+      "direction": "Eastbound",
+      "lat": 35.83652,
+      "lon": -78.30149,
+      "location": "CCTV05-US64-437E_OLDBUNN",
+      "county": null,
+      "videoUrl": "https://cfsse13.services.ncdot.gov:8887/chan-5640_l/index.m3u8"
+    },
+    {
       "id": 5563,
       "roadway": "I-40",
       "direction": "Southbound",
@@ -4852,6 +5102,56 @@
       "location": "CCTV05-I40-279W_I885",
       "county": null,
       "videoUrl": "https://cfsse01.services.ncdot.gov:8887/chan-5641_l/index.m3u8"
+    },
+    {
+      "id": 5564,
+      "roadway": "US-64 BUS",
+      "direction": "Southbound",
+      "lat": 35.796,
+      "lon": -78.53459,
+      "location": "CCTV05-US64BUS-W_OLDMILBURNIE",
+      "county": null,
+      "videoUrl": "https://cfsse02.services.ncdot.gov:8887/chan-5642_l/index.m3u8"
+    },
+    {
+      "id": 5565,
+      "roadway": "US-64",
+      "direction": "Eastbound",
+      "lat": 35.79359,
+      "lon": -78.54861,
+      "location": "CCTV05-US64BUS-E_ROGERS",
+      "county": null,
+      "videoUrl": "https://cfsse03.services.ncdot.gov:8887/chan-5643_l/index.m3u8"
+    },
+    {
+      "id": 5566,
+      "roadway": "US-64",
+      "direction": "Eastbound",
+      "lat": 35.79813,
+      "lon": -78.48727,
+      "location": "CCTV05-US64BUS-E_SMITHFIELD",
+      "county": null,
+      "videoUrl": "https://cfsse04.services.ncdot.gov:8887/chan-5644_l/index.m3u8"
+    },
+    {
+      "id": 5567,
+      "roadway": "US-64",
+      "direction": "Southbound",
+      "lat": 35.7988,
+      "lon": -78.56306,
+      "location": "CCTV05-US64BUS-W_NEWHOPE",
+      "county": null,
+      "videoUrl": "https://cfsse05.services.ncdot.gov:8887/chan-5645_l/index.m3u8"
+    },
+    {
+      "id": 5568,
+      "roadway": "US-70",
+      "direction": "Southbound",
+      "lat": 35.79753,
+      "lon": -78.578,
+      "location": "CCTV05-US64BUS-W_TRAWICK",
+      "county": null,
+      "videoUrl": "https://cfsse06.services.ncdot.gov:8887/chan-5646_l/index.m3u8"
     },
     {
       "id": 5570,
@@ -4944,6 +5244,16 @@
       "videoUrl": "https://cfsse02.services.ncdot.gov:8887/chan-5668_l/index.m3u8"
     },
     {
+      "id": 5591,
+      "roadway": "I-40",
+      "direction": "Eastbound",
+      "lat": 35.84011,
+      "lon": -78.78192,
+      "location": "CCTV05-I40-286E_OLDREEDYCREEK",
+      "county": null,
+      "videoUrl": "https://cfsse03.services.ncdot.gov:8887/chan-5669_l/index.m3u8"
+    },
+    {
       "id": 5592,
       "roadway": "I-40",
       "direction": "Southbound",
@@ -5022,6 +5332,36 @@
       "location": "CCTV05-I440-10E_WAKEFOREST",
       "county": null,
       "videoUrl": "https://cfsse11.services.ncdot.gov:8887/chan-5690_l/index.m3u8"
+    },
+    {
+      "id": 5613,
+      "roadway": "I-440",
+      "direction": "Eastbound",
+      "lat": 35.80494,
+      "lon": -78.59665,
+      "location": "CCTV05-I440-12E_YONKERS",
+      "county": null,
+      "videoUrl": "https://cfsse13.services.ncdot.gov:8887/chan-5692_l/index.m3u8"
+    },
+    {
+      "id": 5614,
+      "roadway": "I-440",
+      "direction": "Southbound",
+      "lat": 35.79477,
+      "lon": -78.58249,
+      "location": "CCTV05-I440-13W_US64BUS",
+      "county": null,
+      "videoUrl": "https://cfsse01.services.ncdot.gov:8887/chan-5693_l/index.m3u8"
+    },
+    {
+      "id": 5615,
+      "roadway": "I-440",
+      "direction": "Southbound",
+      "lat": 35.78154,
+      "lon": -78.57302,
+      "location": "CCTV05-I440-14W_I87",
+      "county": null,
+      "videoUrl": "https://cfsse02.services.ncdot.gov:8887/chan-5694_l/index.m3u8"
     },
     {
       "id": 5616,
@@ -5134,6 +5474,46 @@
       "videoUrl": "https://cfsse08.services.ncdot.gov:8887/chan-5706_l/index.m3u8"
     },
     {
+      "id": 5634,
+      "roadway": "I-540",
+      "direction": "Southbound",
+      "lat": 35.87584,
+      "lon": -78.57695,
+      "location": "CCTV05-I540-16W_US1",
+      "county": null,
+      "videoUrl": "https://cfsse03.services.ncdot.gov:8887/chan-5713_l/index.m3u8"
+    },
+    {
+      "id": 5635,
+      "roadway": "I-540",
+      "direction": "Southbound",
+      "lat": 35.87372,
+      "lon": -78.56775,
+      "location": "CCTV05-I540-17W_TRIANGLETOWN",
+      "county": null,
+      "videoUrl": "https://cfsse05.services.ncdot.gov:8887/chan-5714_l/index.m3u8"
+    },
+    {
+      "id": 5636,
+      "roadway": "I-540",
+      "direction": "Eastbound",
+      "lat": 35.86145,
+      "lon": -78.54872,
+      "location": "CCTV05-I540-18E_US401",
+      "county": null,
+      "videoUrl": "https://cfsse10.services.ncdot.gov:8887/chan-5715_l/index.m3u8"
+    },
+    {
+      "id": 5638,
+      "roadway": "I-540",
+      "direction": "Southbound",
+      "lat": 35.85501,
+      "lon": -78.53212,
+      "location": "CCTV05-I540-19.3W",
+      "county": null,
+      "videoUrl": "https://cfsse06.services.ncdot.gov:8887/chan-5717_l/index.m3u8"
+    },
+    {
       "id": 5639,
       "roadway": "I-540",
       "direction": "Southbound",
@@ -5142,6 +5522,46 @@
       "location": "CCTV05-I540-2.5W",
       "county": null,
       "videoUrl": "https://cfsse07.services.ncdot.gov:8887/chan-5718_l/index.m3u8"
+    },
+    {
+      "id": 5640,
+      "roadway": "I-540",
+      "direction": "Eastbound",
+      "lat": 35.8465,
+      "lon": -78.52294,
+      "location": "CCTV05-I540-20E_BUFFALOE",
+      "county": null,
+      "videoUrl": "https://cfsse08.services.ncdot.gov:8887/chan-5719_l/index.m3u8"
+    },
+    {
+      "id": 5641,
+      "roadway": "I-540",
+      "direction": "Southbound",
+      "lat": 35.82118,
+      "lon": -78.51593,
+      "location": "CCTV05-I540-22W_OLDMILBURNIE",
+      "county": null,
+      "videoUrl": "https://cfsse09.services.ncdot.gov:8887/chan-5720_l/index.m3u8"
+    },
+    {
+      "id": 5642,
+      "roadway": "I-540",
+      "direction": "Eastbound",
+      "lat": 35.79531,
+      "lon": -78.51573,
+      "location": "CCTV05-I540-24E_US64BUS",
+      "county": null,
+      "videoUrl": "https://cfsse11.services.ncdot.gov:8887/chan-5721_l/index.m3u8"
+    },
+    {
+      "id": 5643,
+      "roadway": "I-540",
+      "direction": "Northbound",
+      "lat": 35.77289,
+      "lon": -78.50665,
+      "location": "CCTV05-I540-25M_OLDFAISON",
+      "county": null,
+      "videoUrl": "https://cfsse12.services.ncdot.gov:8887/chan-5722_l/index.m3u8"
     },
     {
       "id": 5645,
@@ -5242,6 +5662,16 @@
       "location": "CCTV05-I540-9W_CREEDMOORRMS",
       "county": null,
       "videoUrl": "https://cfsse09.services.ncdot.gov:8887/chan-5733_l/index.m3u8"
+    },
+    {
+      "id": 5655,
+      "roadway": "I-587",
+      "direction": "Southbound",
+      "lat": 35.83344,
+      "lon": -78.29632,
+      "location": "CCTV05-US264-20W",
+      "county": null,
+      "videoUrl": "https://cfsse11.services.ncdot.gov:8887/chan-5734_l/index.m3u8"
     },
     {
       "id": 5656,
@@ -5703,6 +6133,16 @@
       "location": "CCTV07-I840-4W_FLEMING",
       "county": null,
       "videoUrl": "https://cftse06.services.ncdot.gov:8887/chan-5809_l/index.m3u8"
+    },
+    {
+      "id": 5728,
+      "roadway": "I-840",
+      "direction": "Both Directions",
+      "lat": 36.13618,
+      "lon": -79.87135,
+      "location": "CCTV07-I840-5.5M",
+      "county": null,
+      "videoUrl": "https://cftse07.services.ncdot.gov:8887/chan-5810_l/index.m3u8"
     },
     {
       "id": 5729,
@@ -7472,6 +7912,16 @@
       "videoUrl": "https://cftse01.services.ncdot.gov:8887/chan-6082_l/index.m3u8"
     },
     {
+      "id": 5955,
+      "roadway": "US-421",
+      "direction": "Southbound",
+      "lat": 36.11324,
+      "lon": -80.12956,
+      "location": "CCTV09-I74-53.5W_US421",
+      "county": null,
+      "videoUrl": "https://cftse03.services.ncdot.gov:8887/chan-6083_l/index.m3u8"
+    },
+    {
       "id": 5956,
       "roadway": "US-421",
       "direction": "Southbound",
@@ -7490,6 +7940,16 @@
       "location": "CCTV09-US421-228S_LINVILLE",
       "county": null,
       "videoUrl": "https://cftse10.services.ncdot.gov:8887/chan-6085_l/index.m3u8"
+    },
+    {
+      "id": 5958,
+      "roadway": "US-421",
+      "direction": "Both Directions",
+      "lat": 36.10626,
+      "lon": -80.18005,
+      "location": "CCTV09-US421-229M",
+      "county": null,
+      "videoUrl": "https://cftse11.services.ncdot.gov:8887/chan-6086_l/index.m3u8"
     },
     {
       "id": 5959,
@@ -7977,6 +8437,36 @@
       "videoUrl": "https://cfsse11.services.ncdot.gov:8887/chan-6174_l/index.m3u8"
     },
     {
+      "id": 6011,
+      "roadway": "US-64 BUS",
+      "direction": "Westbound",
+      "lat": 35.79905,
+      "lon": -78.47473,
+      "location": "CCTV05-US64BUS_FIRST",
+      "county": null,
+      "videoUrl": "https://cfsse11.services.ncdot.gov:8887/chan-6187_l/index.m3u8"
+    },
+    {
+      "id": 6012,
+      "roadway": "US-64 BUS",
+      "direction": "Westbound",
+      "lat": 35.79861,
+      "lon": -78.49523,
+      "location": "CCTV05-US64BUS_PARKSIDE",
+      "county": null,
+      "videoUrl": "https://cfsse01.services.ncdot.gov:8887/chan-6188_l/index.m3u8"
+    },
+    {
+      "id": 6014,
+      "roadway": "US-64 BUS",
+      "direction": "Westbound",
+      "lat": 35.79526,
+      "lon": -78.52062,
+      "location": "CCTV05-US64BUS_HODGE",
+      "county": null,
+      "videoUrl": "https://cfsse13.services.ncdot.gov:8887/chan-6190_l/index.m3u8"
+    },
+    {
       "id": 6015,
       "roadway": "I-95",
       "direction": "Southbound",
@@ -8230,6 +8720,16 @@
       "videoUrl": "https://cfese04.services.ncdot.gov:8887/chan-6284_l/index.m3u8"
     },
     {
+      "id": 6045,
+      "roadway": "US-1",
+      "direction": "Southbound",
+      "lat": 35.73775,
+      "lon": -78.79253,
+      "location": "CCTV05-US1-98S_US64",
+      "county": null,
+      "videoUrl": "https://cfsse02.services.ncdot.gov:8887/chan-6302_l/index.m3u8"
+    },
+    {
       "id": 6047,
       "roadway": "US-401",
       "direction": "Northbound",
@@ -8298,6 +8798,16 @@
       "location": "CCTV05-US1-SR1931",
       "county": null,
       "videoUrl": "https://cfsse06.services.ncdot.gov:8887/chan-6326_l/index.m3u8"
+    },
+    {
+      "id": 6057,
+      "roadway": "I-440",
+      "direction": "Eastbound",
+      "lat": 35.81418,
+      "lon": -78.6052,
+      "location": "CCTV05-I440-11E_US1",
+      "county": null,
+      "videoUrl": "https://cfsse05.services.ncdot.gov:8887/chan-6333_l/index.m3u8"
     },
     {
       "id": 6058,
