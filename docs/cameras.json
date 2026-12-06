@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T16:01:05.366Z",
-  "count": 1013,
+  "updated": "2026-12-06T16:03:05.908Z",
+  "count": 1012,
   "cameras": [
     {
       "id": 4020,
@@ -3600,16 +3600,6 @@
       "videoUrl": "https://cfese02.services.ncdot.gov:8887/chan-5468_l/index.m3u8"
     },
     {
-      "id": 5392,
-      "roadway": "US-17",
-      "direction": "Northbound",
-      "lat": 35.09681,
-      "lon": -77.02789,
-      "location": "CCTV02-US17-149N",
-      "county": null,
-      "videoUrl": "https://cfsse05.services.ncdot.gov:8887/chan-5469_l/index.m3u8"
-    },
-    {
       "id": 5393,
       "roadway": "US-17",
       "direction": "Southbound",
@@ -3868,16 +3858,6 @@
       "location": "CCTV04-I95-141M_NC43",
       "county": null,
       "videoUrl": "https://cfese02.services.ncdot.gov:8887/chan-5505_l/index.m3u8"
-    },
-    {
-      "id": 5429,
-      "roadway": "I-95",
-      "direction": "Northbound",
-      "lat": 36.06359,
-      "lon": -77.82237,
-      "location": "CCTV04-I95-145N_NC48",
-      "county": null,
-      "videoUrl": "https://cfese06.services.ncdot.gov:8887/chan-5506_l/index.m3u8"
     },
     {
       "id": 5430,
@@ -5331,6 +5311,16 @@
       "location": "CCTV05-US70-NC50_2",
       "county": null,
       "videoUrl": "https://cfsse10.services.ncdot.gov:8887/chan-5662_l/index.m3u8"
+    },
+    {
+      "id": 5585,
+      "roadway": "I-440",
+      "direction": "Southbound",
+      "lat": 35.80476,
+      "lon": -78.69434,
+      "location": "PCCTV05-I440-4W_WADE",
+      "county": null,
+      "videoUrl": "https://cfsse09.services.ncdot.gov:8887/chan-5663_l/index.m3u8"
     },
     {
       "id": 5586,
