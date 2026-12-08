@@ -1,247 +1,102 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="referrer" content="no-referrer">
-    <title>I-26 CCTV</title>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.8/hls.min.js"></script>
-    <style>
-        * { box-sizing: border-box; }
-        html, body {
-            margin: 0; padding: 0; width: 100%; height: 100%;
-            background-color: #000; font-family: sans-serif;
-            overflow: hidden; /* Prevents all accidental scrolling */
-        }
-
-        body {
-            padding-bottom: env(safe-area-inset-bottom);
-        }
-        
-        .video-grid {
-            display: grid;
-            width: 100%;
-            height: 100vh; /* fallback for browsers without dvh support */
-            height: 100dvh; /* actual visible viewport, accounts for mobile browser chrome */
-            gap: 6px; 
-            padding: 6px;
-        }
-
-        /* --- HARD-LOCKED VIEWPORT GRID MATCHING --- */
-
-        /* Desktop Layout -> 3x3 Grid forced to fit screen height */
-        @media (min-width: 768px) {
-            .video-grid { 
-                grid-template-columns: repeat(3, 1fr); 
-                grid-template-rows: repeat(3, 1fr); 
-            }
-        }
-
-        /* Mobile Layout -> 3 Rows vertical stack forced to fit screen height */
-        @media (max-width: 767px) {
-            .video-grid { 
-                grid-template-columns: 1fr; 
-                grid-template-rows: repeat(3, 1fr); 
-            }
-        }
-
-        .video-wrapper { 
-            position: relative; 
-            width: 100%; 
-            height: 100%; /* Spans exactly to fill its grid track fraction */
-            background: #111; 
-            overflow: hidden;
-            border-radius: 4px;
-        }
-        
-        video { 
-            width: 100%; 
-            height: 100%; 
-            object-fit: contain; /* Keeps 16:9 ratio clean with pillarboxes if ratios conflict */
-            display: block; 
-        }
-        
-        /* Low-Profile Navigation Buttons */
-        .nav-btn {
-            position: fixed; 
-            top: 50%; 
-            transform: translateY(-50%);
-            background: rgba(0, 0, 0, 0.4); 
-            color: rgba(255, 255, 255, 0.7); 
-            border: 1px solid rgba(255, 255, 255, 0.15);
-            padding: 20px 10px; 
-            font-size: 20px; 
-            cursor: pointer; 
-            z-index: 10;
-            transition: background 0.2s, color 0.2s, border-color 0.2s; 
-            user-select: none; 
-            border-radius: 4px;
-        }
-        
-        .nav-btn:hover { 
-            background: rgba(0, 0, 0, 0.8); 
-            color: #fff;
-            border-color: rgba(255, 255, 255, 0.5);
-        }
-        
-        .nav-btn.hidden { display: none; }
-        #prev-btn { left: 2px; }  
-        #next-btn { right: 2px; }
-
-        @media (max-width: 767px) {
-            .nav-btn {
-                padding: 14px 8px;
-                font-size: 15px;
-                background: rgba(0, 0, 0, 0.3);
-                color: rgba(255, 255, 255, 0.6);
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="referrer" content="no-referrer">
+<title>NC Traffic</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.8/hls.min.js"></script>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <button id="prev-btn" class="nav-btn hidden">&larr; West</button>
-    <button id="next-btn" class="nav-btn hidden">East &rarr;</button>
-    <div id="grid" class="video-grid"></div>
 
-    <script>
-        // --- START TOKENS ---
-        const tokenConfig = {
-  "chan-5373_l": "72eed598589f9d6391995fbf2102f9b98194e48366809063e5e968ffdd256f61", // Pond Rd
-  "chan-5374_l": "ee78cf35d3d843cb2844adc6d2d0a8c06756775a935e4fed60416326d667d169", // Brevard Rd
-  "chan-5375_l": "4711b829a83fef66eaf87b9e35e66209e63fb05d3a48306b7ecc38f773454496", // Ferry Rd
-  "chan-6880_l": "b94e39279103435accb72dc45f3495fb8ba8ae75f991c3e2556d589a436dfe0c", // Exit 35 W         
-  "chan-5376_l": "996af7d5822f561183128744be458af1a723d316746c2fa30996b0225be28b6a", // Exit 35 Portable
-  "chan-6447_l": "b7f5f01599b659867fbbfb5df0dfeaf147d4f22db495f8c1e6c35c658803022a", // Exit 35 E
-  "chan-6881_l": "08d54a80b4300cf04fe462fc44056bfe8e8e04fec234a534ea869dde36e80b72", // BRP
-  "chan-5378_l": "fd741e57b578966f1fb757d735a82e2013d9463bb15ead377ee91ce83100b04f", // Long Shoals
-  "chan-6332_l": "c4831d41c689337b5b7057b596c984eadba270c96dd71b9eb01fa309be44abc8", // MM 39.6
-  "chan-5381_l": "9741ab1dea99a0828bd1ed56e4f8d9a5e7eccace8787b93dd6bba93ce7b34540", // Airport
-  "chan-5432_l": "51002e609d3de6ccbfcbc31e367ebe4374700485f309dcb2c3527aac7dfab289", // Rest Area
-  "chan-5440_l": "ca94f59b7d272924ffd6a95932a620110b5d6c8cd1a677e401154dd58e8d60e1", // US-25
-  "chan-5441_l": "720b96853f3b48d4d15c91fd7c168250767d6f5cb29ef632f0650b93397b836b", // MM 45.2
-  "chan-6279_l": "fccb2afd1e349de618bc76e0dea08e274ef4fbc94a0dfcdbe8c05aaefc92a463", // Weigh Station
-  "chan-6446_l": "a97973061e5c39c169d3f515228c7f61377ebc33461b6f69236f25a18fcd677a", // MM 48.2
-  "chan-5443_l": "2fc62b1e6899d8b94d2024511a25b3c586148f024575a040c7e4548e47680b98", // US-64
-  "chan-6275_l": "6eae493481764390486b6e1dfd1a30ad594764d307d5d434fc5ff42a576a8998", // Tracey Grove
-  "chan-6276_l": "13f2d29ef6b6d563833ad16937ea41548bf6e833231439f12fd4b13f87549090", // Upward Rd
-  "chan-6327_l": "ff9a4758392aa6052147626e9bcb2b38199d3c65b93177b73cfcb0c1730bc7e3", // US-25
-  "chan-6308_l": "3fd4715457ba16fc5832e75ac2c7effbed493d10c79c37e8ac5aaffe711c65c0", // MM 55.7 Green River
-  "chan-6328_l": "910306bcad1de899355e50d0210df9d0d317ac2aeb7ae09f75ae05c59cc765a9", // Exit 59
-  "chan-5444_l": "99c61bf0635667cb6723321bae02557a19e9bb9e782dc42b539b959f4c02a0e5", // MM 64.5
-  "chan-5446_l": "13c7f623cd77ea451a941b271749be08c1b3021d9b420aa8e6a85c86e0085c08", // Exit 67
-  "chan-5445_l": "4177aecdbdce753533183ec1d3350e6acd16dd9a75ce26a25bbecd82f53469aa", // US-74/NC-108
-  "updated": "2026-12-02 12:15:58 UTC"
-};
-        // --- END TOKENS ---
+  <div id="top-bar-group">
+    <div id="status-bar">
+      <div class="coords-block">
+        <span class="dot searching" id="gps-dot"></span>
+        <span id="gps-text">Locating…</span>
+      </div>
+      <div class="speed-block">
+        <div class="speed-label">MPH</div>
+        <div class="speed-value" id="speed-value">—</div>
+      </div>
+      <div class="highway-block" id="highway-block">
+        <div class="shield-group" id="shield-group"></div>
+        <div class="highway-info">
+          <div class="highway" id="highway-text">—</div>
+        </div>
+        <div class="mile-marker-sign" id="mile-marker-sign">
+          <div class="mm-label">MILE</div>
+          <div class="mm-value" id="mm-value">—</div>
+        </div>
+      </div>
+    </div>
 
-        const cameraChannels = [
-            { host: "cfase02", chan: "chan-5373_l" },
-            { host: "cfase03", chan: "chan-5374_l" },
-            { host: "cfase04", chan: "chan-5375_l" },
-            { host: "cfase05", chan: "chan-6880_l" },
-            { host: "cfsse11", chan: "chan-5376_l" },
-            { host: "cfase06", chan: "chan-6447_l" },
-            { host: "cfase01", chan: "chan-6881_l" },
-            { host: "cfase01", chan: "chan-5378_l" },
-            { host: "cfase02", chan: "chan-6332_l" },
-            { host: "cfase04", chan: "chan-5381_l" },
-            { host: "cfase04", chan: "chan-5432_l" },
-            { host: "cfase03", chan: "chan-5440_l" },
-            { host: "cfsse13", chan: "chan-5441_l" },
-            { host: "cfase03", chan: "chan-6279_l" },
-            { host: "cfase05", chan: "chan-6446_l" },
-            { host: "cfase02", chan: "chan-5443_l" },
-            { host: "cfase01", chan: "chan-6275_l" },
-            { host: "cfase03", chan: "chan-6276_l" },
-            { host: "cfsse05", chan: "chan-6327_l" },
-            { host: "cfsse10", chan: "chan-6308_l" },
-            { host: "cfsse05", chan: "chan-6328_l" },
-            { host: "cfsse03", chan: "chan-5444_l" },
-            { host: "cfase03", chan: "chan-5446_l" },
-            { host: "cfase05", chan: "chan-5445_l" },
-        ];
+    <div id="msg-sign-banner" role="alert">
+      <div id="msg-banner-content"></div>
+      <div id="msg-scan-controls" style="display:none;">
+        <button id="msg-scan-behind-btn" aria-label="Previous sign">◀</button>
+        <button id="msg-scan-counter-btn" aria-label="Return to live tracking"></button>
+        <button id="msg-scan-ahead-btn" aria-label="Next sign">▶</button>
+      </div>
+    </div>
+  </div>
 
-        const cameraSources = cameraChannels.map(cam =>
-            `https://${cam.host}.services.ncdot.gov:8887/${cam.chan}/xflow.m3u8?token=${tokenConfig[cam.chan]}`
-        );
+  <div id="scan-bar">
+    <button id="scan-behind-btn">◀ Cam Behind</button>
+    <button id="scan-locate-btn" title="Return to live tracking">Closest Cam</button>
+    <button id="scan-ahead-btn">Cam Ahead ▶</button>
+  </div>
 
-        const isMobile = window.innerWidth < 768;
-        const CAMS_PER_PAGE = isMobile ? 3 : 9; 
-        
-        let currentPage = 0;
-        let activeHlsInstances = [];
+  <div id="cam-list">
+    <div class="cam-slot empty" id="slot-0">Waiting for GPS + highway lock…</div>
+    <div class="cam-slot empty" id="slot-1">—</div>
+  </div>
 
-        const gridEl  = document.getElementById('grid');
-        const prevBtn = document.getElementById('prev-btn');
-        const nextBtn = document.getElementById('next-btn');
+  <div id="sim-panel">
+    <details>
+      <summary>🧪 Simulate a drive (no GPS needed)</summary>
+      <div class="sim-body">
+        <label>Start (lat,lon)
+          <input type="text" id="sim-start" placeholder="35.2034,-80.9631" value="35.819716,-78.741887">
+        </label>
+        <label>End (lat,lon)
+          <input type="text" id="sim-end" placeholder="35.3050,-80.9530" value="35.891144,-78.849057">
+        </label>
+        <label>Speed (mph)
+          <input type="number" id="sim-speed" value="60" min="5" max="100">
+        </label>
+        <label>Playback speed
+          <select id="sim-multiplier">
+            <option value="1" selected>Real-time (1x)</option>
+            <option value="2">2x fast-forward</option>
+            <option value="5">5x fast-forward</option>
+            <option value="10">10x fast-forward</option>
+          </select>
+        </label>
+        <div class="sim-buttons">
+          <button id="sim-start-btn">Start simulation</button>
+          <button id="sim-stop-btn">Stop</button>
+        </div>
+        <div class="sim-hint">Tip: pick two coordinates that are both on the same highway in cameras.json, a few miles apart, so you're guaranteed to pass real cameras. Open the Debug panel below to watch bearing/highway lock in real time.</div>
+      </div>
+    </details>
+  </div>
 
-        function destroyCurrentStreams() {
-            activeHlsInstances.forEach(hls => { hls.detachMedia(); hls.destroy(); });
-            activeHlsInstances = [];
-            gridEl.querySelectorAll('video').forEach(v => { v.pause(); v.removeAttribute('src'); v.load(); });
-            gridEl.innerHTML = '';
-        }
+  <details id="debug">
+    <summary>Debug info</summary>
+    <div id="debug-content">—</div>
+  </details>
 
-        function loadPage(pageNumber) {
-            destroyCurrentStreams();
 
-            const start = pageNumber * CAMS_PER_PAGE;
-            const pageStreams = cameraSources.slice(start, start + CAMS_PER_PAGE);
-
-            pageStreams.forEach((source, i) => {
-                const wrapper = document.createElement('div');
-                wrapper.className = 'video-wrapper';
-                const video = document.createElement('video');
-                
-                video.muted = true;
-                video.autoplay = true;
-                video.controls = true;
-                video.setAttribute('playsinline', 'true');
-                video.setAttribute('webkit-playsinline', 'true');
-                
-                wrapper.appendChild(video);
-                gridEl.appendChild(wrapper);
-
-                // Native HLS first: a plain <video src> load sends no Origin header,
-                // which is what the NCDOT servers accept. hls.js (CORS requests) is the fallback.
-                if (video.canPlayType('application/vnd.apple.mpegurl')) {
-                    // Stagger starts (nine at once made most of them fail) and retry on error.
-                    let retries = 0;
-                    const start = () => {
-                        if (!video.isConnected) return;   // user already paged away
-                        video.src = source;
-                        video.load();
-                        video.play().catch(err => console.log("Autoplay blocked:", err));
-                    };
-                    video.addEventListener('error', () => {
-                        if (retries < 4) { retries++; setTimeout(start, 1500 * retries); }
-                    });
-                    setTimeout(start, i * 700);
-                } else if (typeof Hls !== 'undefined' && Hls.isSupported()) {
-                    const hls = new Hls({ maxBufferLength: 6, lowLatencyMode: true });
-                    hls.loadSource(source);
-                    hls.attachMedia(video);
-                    hls.on(Hls.Events.MANIFEST_PARSED, () => {
-                        video.play().catch(err => console.log("Autoplay blocked:", err));
-                    });
-                    activeHlsInstances.push(hls);
-                }
-            });
-            updateNavButtons();
-        }
-
-        function updateNavButtons() {
-            const totalPages = Math.ceil(cameraSources.length / CAMS_PER_PAGE);
-            currentPage > 0 ? prevBtn.classList.remove('hidden') : prevBtn.classList.add('hidden');
-            currentPage < totalPages - 1 ? nextBtn.classList.remove('hidden') : nextBtn.classList.add('hidden');
-        }
-
-        prevBtn.addEventListener('click', () => { if (currentPage > 0) { currentPage--; loadPage(currentPage); } });
-        nextBtn.addEventListener('click', () => {
-            if (currentPage < Math.ceil(cameraSources.length / CAMS_PER_PAGE) - 1) { currentPage++; loadPage(currentPage); }
-        });
-
-        document.addEventListener("DOMContentLoaded", () => loadPage(currentPage));
-    </script>
+  <script src="js/00_config.js"></script>
+  <script src="js/01_state.js"></script>
+  <script src="js/02_geo-utils.js"></script>
+  <script src="js/03_highway.js"></script>
+  <script src="js/04_messagesigns.js"></script>
+  <script src="js/05_cameras.js"></script>
+  <script src="js/06_browse.js"></script>
+  <script src="js/07_position.js"></script>
+  <script src="js/08_main.js"></script>
 </body>
 </html>
