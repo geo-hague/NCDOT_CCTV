@@ -24,6 +24,12 @@ SHARD_TIMEOUT="${SHARD_TIMEOUT:-2400}"
 exec 9>"/tmp/refresh-$(basename "$REPO_DIR").lock"
 flock -n 9 || { log "previous run still going - skipping"; exit 0; }
 
+# git refuses to commit without an author identity. Use yours if one is set; otherwise
+# set a default for THIS repo only (stored in .git/config, so it also works for any
+# other user, such as Home Assistant, that runs this script).
+git config user.email >/dev/null 2>&1 || git config user.email "pi-token-refresh@localhost"
+git config user.name  >/dev/null 2>&1 || git config user.name  "Pi token refresh"
+
 BRANCH="$(git rev-parse --abbrev-ref HEAD)"
 git checkout -- docs/cameras.json tokens.json 2>/dev/null || true # drop leftovers from an earlier failed run
 git pull --rebase --autostash --quiet origin "$BRANCH" || { log "git pull failed"; exit 1; }
@@ -65,7 +71,7 @@ run_phase() {
 
   git add docs/cameras.json tokens.json   # update-cameras.yml on GitHub re-applies tokens from tokens.json
   if git diff --staged --quiet; then log "[$phase] no token changes"; return 0; fi
-  git commit -q -m "Automated Token Update ($phase) [skip ci]"
+  git commit -q -m "Automated Token Update ($phase) [skip ci]" || { log "[$phase] git commit failed"; return 1; }
   if git pull --rebase --autostash --quiet origin "$BRANCH" && git push --quiet origin "$BRANCH"; then
     log "[$phase] pushed fresh tokens"
   else
