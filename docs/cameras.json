@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T00:01:59.424Z",
-  "count": 1031,
+  "updated": "2026-12-12T22:51:10.718Z",
+  "count": 1032,
   "cameras": [
     {
       "id": 4020,
@@ -6438,16 +6438,6 @@
       "videoUrl": "https://cfese05.services.ncdot.gov:8887/chan-5789_l/index.m3u8"
     },
     {
-      "id": 5718,
-      "roadway": "US-74",
-      "direction": "Both Directions",
-      "lat": 34.74902,
-      "lon": -79.34365,
-      "location": "CCTV06-US74-191M_PATTERSON",
-      "county": null,
-      "videoUrl": "https://cfese02.services.ncdot.gov:8887/chan-5798_l/index.m3u8"
-    },
-    {
       "id": 5719,
       "roadway": "I-95",
       "direction": "Both Directions",
@@ -8450,6 +8440,16 @@
       "videoUrl": "https://cftse10.services.ncdot.gov:8887/chan-6085_l/index.m3u8"
     },
     {
+      "id": 5958,
+      "roadway": "US-421",
+      "direction": "Both Directions",
+      "lat": 36.10626,
+      "lon": -80.18005,
+      "location": "CCTV09-US421-229M",
+      "county": null,
+      "videoUrl": "https://cftse11.services.ncdot.gov:8887/chan-6086_l/index.m3u8"
+    },
+    {
       "id": 5959,
       "roadway": "I-40",
       "direction": "Eastbound",
@@ -10138,6 +10138,16 @@
       "location": "CCTV09-NC192-3W",
       "county": null,
       "videoUrl": "https://cftse09.services.ncdot.gov:8887/chan-6677_l/index.m3u8"
+    },
+    {
+      "id": 6164,
+      "roadway": "I-74",
+      "direction": "Eastbound",
+      "lat": 36.0587,
+      "lon": -80.1476,
+      "location": "CCTV09-I74-57.5E-HIGHPOINT",
+      "county": null,
+      "videoUrl": "https://cftse08.services.ncdot.gov:8887/chan-6678_l/index.m3u8"
     },
     {
       "id": 6165,
