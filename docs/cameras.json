@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T13:54:53.989Z",
-  "count": 1030,
+  "updated": "2026-12-18T13:31:26.992Z",
+  "count": 1033,
   "cameras": [
     {
       "id": 4020,
@@ -21,6 +21,16 @@
       "location": "CCTV10-I485-13.7I",
       "county": null,
       "videoUrl": "https://cfmse02.services.ncdot.gov:8887/chan-5136_l/index.m3u8"
+    },
+    {
+      "id": 4022,
+      "roadway": "I-77",
+      "direction": "Southbound",
+      "lat": 35.19151,
+      "lon": -80.88594,
+      "location": "CCTV10-I77-6.5S",
+      "county": null,
+      "videoUrl": "https://cfmse03.services.ncdot.gov:8887/chan-5137_l/index.m3u8"
     },
     {
       "id": 4023,
@@ -221,6 +231,17 @@
       "county": null,
       "videoUrl": "https://cfmse02.services.ncdot.gov:8887/chan-5160_l/index.m3u8",
       "token": "57e0fa066abc158c851fb10ca8dfc49bd6a660685f6639af39516a36b2909c58"
+    },
+    {
+      "id": 4046,
+      "roadway": "I-85",
+      "direction": "Southbound",
+      "lat": 35.2734,
+      "lon": -80.8322,
+      "location": "CCTV10-I85-39S",
+      "county": null,
+      "videoUrl": "https://cfmse03.services.ncdot.gov:8887/chan-5161_l/index.m3u8",
+      "token": "3ae3d34d83bdef89d0bc1cfe307967697a6fa5cd6377b17dcdb865e0a2fe7b40"
     },
     {
       "id": 4047,
@@ -7769,6 +7790,17 @@
       "location": "CCTV09-US52-110N_MLK",
       "county": null,
       "videoUrl": "https://cftse03.services.ncdot.gov:8887/chan-5999_l/index.m3u8"
+    },
+    {
+      "id": 5873,
+      "roadway": "I-40",
+      "direction": "Eastbound",
+      "lat": 36.06323,
+      "lon": -80.29228,
+      "location": "CCTV09-I40-190E_BURKEMILL",
+      "county": null,
+      "videoUrl": "https://cftse10.services.ncdot.gov:8887/chan-6001_l/index.m3u8",
+      "token": "86c9950381b589611f3b8a49679bb3776c1b018e3562162a91c756f144d28d8c"
     },
     {
       "id": 5884,
