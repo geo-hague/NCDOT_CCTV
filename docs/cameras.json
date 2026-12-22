@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T16:28:33.586Z",
-  "count": 1026,
+  "updated": "2026-12-22T14:43:51.862Z",
+  "count": 1034,
   "cameras": [
     {
       "id": 4020,
@@ -3573,16 +3573,6 @@
       "videoUrl": "https://cfese05.services.ncdot.gov:8887/chan-5457_l/index.m3u8"
     },
     {
-      "id": 5381,
-      "roadway": "US-70",
-      "direction": "Both Directions",
-      "lat": 35.12698,
-      "lon": -77.13387,
-      "location": "CCTV02-US70-411M_NC43",
-      "county": null,
-      "videoUrl": "https://cfese06.services.ncdot.gov:8887/chan-5458_l/index.m3u8"
-    },
-    {
       "id": 5382,
       "roadway": "US-70",
       "direction": "Both Directions",
@@ -6339,7 +6329,7 @@
       "id": 5689,
       "roadway": "I-95",
       "direction": "Southbound",
-      "lat": 35.082899,
+      "lat": 35.0829,
       "lon": -78.7871,
       "location": "CCTV06-95-55S_SR1832",
       "county": null,
@@ -6389,8 +6379,8 @@
       "id": 5697,
       "roadway": "I-95",
       "direction": "Southbound",
-      "lat": 35.089986,
-      "lon": -78.782706,
+      "lat": 35.08999,
+      "lon": -78.78271,
       "location": "CCTV06-I95-56S_I95BUS",
       "county": null,
       "videoUrl": "https://cfese01.services.ncdot.gov:8887/chan-5776_l/index.m3u8"
@@ -7720,6 +7710,66 @@
       "videoUrl": "https://cftse02.services.ncdot.gov:8887/chan-5991_l/index.m3u8"
     },
     {
+      "id": 5865,
+      "roadway": "US-52",
+      "direction": "Northbound",
+      "lat": 36.0856,
+      "lon": -80.22868,
+      "location": "CCTV09-US52-108.5N",
+      "county": null,
+      "videoUrl": "https://cftse04.services.ncdot.gov:8887/chan-5992_l/index.m3u8"
+    },
+    {
+      "id": 5866,
+      "roadway": "US-52",
+      "direction": "Northbound",
+      "lat": 36.09028,
+      "lon": -80.22876,
+      "location": "CCTV09-US52-108.75N_RAMS",
+      "county": null,
+      "videoUrl": "https://cftse05.services.ncdot.gov:8887/chan-5993_l/index.m3u8"
+    },
+    {
+      "id": 5867,
+      "roadway": "US-52",
+      "direction": "Southbound",
+      "lat": 36.09026,
+      "lon": -80.22876,
+      "location": "CCTV09-US52-108.75S_RAMS",
+      "county": null,
+      "videoUrl": "https://cftse06.services.ncdot.gov:8887/chan-5994_l/index.m3u8"
+    },
+    {
+      "id": 5868,
+      "roadway": "US-52",
+      "direction": "Northbound",
+      "lat": 36.08346,
+      "lon": -80.22848,
+      "location": "CCTV09-US52-108N_RESEARCH",
+      "county": null,
+      "videoUrl": "https://cftse07.services.ncdot.gov:8887/chan-5995_l/index.m3u8"
+    },
+    {
+      "id": 5869,
+      "roadway": "US-52",
+      "direction": "Southbound",
+      "lat": 36.08458,
+      "lon": -80.23005,
+      "location": "CCTV09-US52-108S_RESEARCH",
+      "county": null,
+      "videoUrl": "https://cftse08.services.ncdot.gov:8887/chan-5996_l/index.m3u8"
+    },
+    {
+      "id": 5871,
+      "roadway": "US-52",
+      "direction": "Northbound",
+      "lat": 36.10506,
+      "lon": -80.23604,
+      "location": "CCTV09-US52-110N_MLK",
+      "county": null,
+      "videoUrl": "https://cftse03.services.ncdot.gov:8887/chan-5999_l/index.m3u8"
+    },
+    {
       "id": 5873,
       "roadway": "I-40",
       "direction": "Eastbound",
@@ -7751,6 +7801,17 @@
       "county": null,
       "videoUrl": "https://cftse11.services.ncdot.gov:8887/chan-6014_l/index.m3u8",
       "token": "c83d51787e058a37c314daa9352af8e183d70ad577703182d231df70e2ffc23a"
+    },
+    {
+      "id": 5887,
+      "roadway": "I-40",
+      "direction": "Southbound",
+      "lat": 36.06576,
+      "lon": -80.25798,
+      "location": "CCTV09-I40-192W_PETERSCREEK",
+      "county": null,
+      "videoUrl": "https://cftse12.services.ncdot.gov:8887/chan-6015_l/index.m3u8",
+      "token": "8d1321c3e907b2b7b6db011f71866425a1a05e3f0dd93d0f689804068ea2de05"
     },
     {
       "id": 5888,
@@ -8276,6 +8337,26 @@
       "token": "600dc091a8bfb177227c024b8dbe78aa550844460f776e6eeefcd0e690844a4e"
     },
     {
+      "id": 5941,
+      "roadway": "MLK",
+      "direction": "Southbound",
+      "lat": 36.08108,
+      "lon": -80.22061,
+      "location": "MLK_WILLIAMSON",
+      "county": null,
+      "videoUrl": "https://cftse08.services.ncdot.gov:8887/chan-6069_l/index.m3u8"
+    },
+    {
+      "id": 5942,
+      "roadway": "MLK",
+      "direction": "Northbound",
+      "lat": 36.08552,
+      "lon": -80.22031,
+      "location": "MLK_RESEARCH",
+      "county": null,
+      "videoUrl": "https://cftse01.services.ncdot.gov:8887/chan-6070_l/index.m3u8"
+    },
+    {
       "id": 5948,
       "roadway": "I-40",
       "direction": "Southbound",
@@ -8567,6 +8648,16 @@
       "location": "CCTV09-US421-242N_LEWISVILLE",
       "county": null,
       "videoUrl": "https://cftse08.services.ncdot.gov:8887/chan-6105_l/index.m3u8"
+    },
+    {
+      "id": 5979,
+      "roadway": "US-52",
+      "direction": "Southbound",
+      "lat": 36.07897,
+      "lon": -80.23082,
+      "location": "CCTV09-US52-107.5S_MOCK",
+      "county": null,
+      "videoUrl": "https://cftse03.services.ncdot.gov:8887/chan-6107_l/index.m3u8"
     },
     {
       "id": 5980,
@@ -10095,16 +10186,6 @@
       "location": "CCTV09-I40-197.5E",
       "county": null,
       "videoUrl": "https://cftse07.services.ncdot.gov:8887/chan-6680_l/index.m3u8"
-    },
-    {
-      "id": 6167,
-      "roadway": "I-40",
-      "direction": "Westbound",
-      "lat": 36.07545,
-      "lon": -80.13958,
-      "location": "CCTV09-I40-199W-I74W",
-      "county": null,
-      "videoUrl": "https://cftse06.services.ncdot.gov:8887/chan-6681_l/index.m3u8"
     },
     {
       "id": 6168,
