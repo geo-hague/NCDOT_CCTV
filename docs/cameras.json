@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T14:32:44.425Z",
-  "count": 1028,
+  "updated": "2026-12-24T14:32:48.285Z",
+  "count": 1022,
   "cameras": [
     {
       "id": 4020,
@@ -1379,16 +1379,6 @@
       "location": "CCTV10-I77-30.8S",
       "county": null,
       "videoUrl": "https://cfmse06.services.ncdot.gov:8887/chan-5298_l/index.m3u8"
-    },
-    {
-      "id": 4182,
-      "roadway": "I-77",
-      "direction": "Northbound",
-      "lat": 35.5323,
-      "lon": -80.86163,
-      "location": "CCTV10-I77-31.4N_LANGTREE",
-      "county": null,
-      "videoUrl": "https://cfmse08.services.ncdot.gov:8887/chan-5300_l/index.m3u8"
     },
     {
       "id": 4183,
@@ -3573,16 +3563,6 @@
       "videoUrl": "https://cfese05.services.ncdot.gov:8887/chan-5457_l/index.m3u8"
     },
     {
-      "id": 5381,
-      "roadway": "US-70",
-      "direction": "Both Directions",
-      "lat": 35.12698,
-      "lon": -77.13387,
-      "location": "CCTV02-US70-411M_NC43",
-      "county": null,
-      "videoUrl": "https://cfese06.services.ncdot.gov:8887/chan-5458_l/index.m3u8"
-    },
-    {
       "id": 5382,
       "roadway": "US-70",
       "direction": "Both Directions",
@@ -3711,16 +3691,6 @@
       "location": "CCTV02-US70-374W_WASHINGTON",
       "county": null,
       "videoUrl": "https://cfese01.services.ncdot.gov:8887/chan-5472_l/index.m3u8"
-    },
-    {
-      "id": 5396,
-      "roadway": "US-70",
-      "direction": "Westbound",
-      "lat": 35.26605,
-      "lon": -77.67615,
-      "location": "CCTV02-US70-380W_NC148",
-      "county": null,
-      "videoUrl": "https://cfese04.services.ncdot.gov:8887/chan-5473_l/index.m3u8"
     },
     {
       "id": 5398,
@@ -4357,16 +4327,6 @@
       "location": "CCTV04-US70BYP-355M_I795",
       "county": null,
       "videoUrl": "https://cfese05.services.ncdot.gov:8887/chan-5548_l/index.m3u8"
-    },
-    {
-      "id": 5473,
-      "roadway": "US-70 BYP",
-      "direction": "Both Directions",
-      "lat": 35.42564,
-      "lon": -77.97984,
-      "location": "CCTV04-US70BYP-356M_US117",
-      "county": null,
-      "videoUrl": "https://cfese02.services.ncdot.gov:8887/chan-5550_l/index.m3u8"
     },
     {
       "id": 5474,
@@ -5604,6 +5564,17 @@
       "county": null,
       "videoUrl": "https://cfsse13.services.ncdot.gov:8887/chan-5679_l/index.m3u8",
       "token": "a766ff23ac92f66495afefba28fc35ec7bf581f5bc5e64c27d940382e6afcd2e"
+    },
+    {
+      "id": 5602,
+      "roadway": "I-40",
+      "direction": "Eastbound",
+      "lat": 35.75247,
+      "lon": -78.64949,
+      "location": "CCTV05-I40-298E_US70",
+      "county": null,
+      "videoUrl": "https://cfsse01.services.ncdot.gov:8887/chan-5680_l/index.m3u8",
+      "token": "873f6010003bdf4a76967c4a4fa7a6dc3fee1362367140838a2085a1571b7238"
     },
     {
       "id": 5603,
@@ -6867,17 +6838,6 @@
       "county": null,
       "videoUrl": "https://cfsse09.services.ncdot.gov:8887/chan-5845_l/index.m3u8",
       "token": "2beb24557be934d9cbd22b95acbd692b7e3a9335e854a20312a23cd0962d7fe7"
-    },
-    {
-      "id": 5761,
-      "roadway": "I-85",
-      "direction": "Northbound",
-      "lat": 36.03786,
-      "lon": -78.9908,
-      "location": "CCTV07-I85-171N",
-      "county": null,
-      "videoUrl": "https://cfsse08.services.ncdot.gov:8887/chan-5847_l/index.m3u8",
-      "token": "aec3151a4bf9d681a3882995ac4068807eb8ff4f0493cfe7de4f4506ed01a253"
     },
     {
       "id": 5762,
@@ -8400,16 +8360,6 @@
       "location": "CCTV09-US421-228S_LINVILLE",
       "county": null,
       "videoUrl": "https://cftse10.services.ncdot.gov:8887/chan-6085_l/index.m3u8"
-    },
-    {
-      "id": 5958,
-      "roadway": "US-421",
-      "direction": "Both Directions",
-      "lat": 36.10626,
-      "lon": -80.18005,
-      "location": "CCTV09-US421-229M",
-      "county": null,
-      "videoUrl": "https://cftse11.services.ncdot.gov:8887/chan-6086_l/index.m3u8"
     },
     {
       "id": 5959,
@@ -10444,16 +10394,6 @@
       "location": "CCTV06-US74-258W_GREENSWAMP",
       "county": null,
       "videoUrl": "https://cfese01.services.ncdot.gov:8887/chan-6352_l/index.m3u8"
-    },
-    {
-      "id": 6224,
-      "roadway": "US-74",
-      "direction": "Westbound",
-      "lat": 34.34926,
-      "lon": -78.65778,
-      "location": "CCTV06-US74-244M_US74BUS",
-      "county": null,
-      "videoUrl": "https://cfese04.services.ncdot.gov:8887/chan-6353_l/index.m3u8"
     },
     {
       "id": 6225,
