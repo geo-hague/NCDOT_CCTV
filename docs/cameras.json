@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T14:59:32.905Z",
-  "count": 1032,
+  "updated": "2027-01-01T15:29:34.123Z",
+  "count": 1030,
   "cameras": [
     {
       "id": 4020,
@@ -1268,16 +1268,6 @@
       "location": "CCTV10-I77-24.6S_SAMFURR",
       "county": null,
       "videoUrl": "https://cfmse07.services.ncdot.gov:8887/chan-5287_l/index.m3u8"
-    },
-    {
-      "id": 4172,
-      "roadway": "I-77",
-      "direction": "Northbound",
-      "lat": 35.43832,
-      "lon": -80.86819,
-      "location": "CCTV10-I77-24.7N_SAMFURR",
-      "county": null,
-      "videoUrl": "https://cfmse08.services.ncdot.gov:8887/chan-5288_l/index.m3u8"
     },
     {
       "id": 4173,
@@ -7091,17 +7081,6 @@
       "county": null,
       "videoUrl": "https://cftse10.services.ncdot.gov:8887/chan-5914_l/index.m3u8",
       "token": "7b698ccc53b9165d8c790116071b1bfc530a12fa0adea9667498523f7d220c64"
-    },
-    {
-      "id": 5797,
-      "roadway": "I-40",
-      "direction": "Southbound",
-      "lat": 36.0629,
-      "lon": -79.90788,
-      "location": "CCTV07-I40-213W_GUILFORDCOLLEGE",
-      "county": null,
-      "videoUrl": "https://cftse12.services.ncdot.gov:8887/chan-5915_l/index.m3u8",
-      "token": "612dcc1319ded82882b2391d1089964dec44625f2834074637efc44c519d8ea0"
     },
     {
       "id": 5798,
